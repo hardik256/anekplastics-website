@@ -114,22 +114,56 @@
         "name": "Electro Fusion Machines",
         "short": "For electrofusion couplers, tees, elbows and saddles.",
         "description": "Electro fusion machines supply controlled power to electrofusion fittings, melting and fusing the fitting to the pipe. Ideal for repairs, tapping saddles and tight trench work.",
-        "image": "",
+        "image": "/assets/img/p-eco-315.webp",
         "children": [
           {
             "slug": "water",
             "name": "Water Application",
             "short": "Electro fusion machines for water supply pipelines.",
             "description": "Electro fusion machines for water supply pipelines. Choose a model below.",
-            "image": "",
+            "image": "/assets/img/p-eco-315.webp",
             "children": [
               {
                 "slug": "eco-315",
                 "name": "ECO 315",
-                "short": "Electro fusion welding machine for water supply pipelines.",
-                "description": "ECO 315 electro fusion welding machine for jointing HDPE pipes and electrofusion fittings in water supply pipelines. Contact us for full specifications and pricing.",
-                "image": "",
-                "children": []
+                "short": "Compact electro fusion machine for water pipelines up to 315 mm.",
+                "description": "ECO 315 is a compact, single-phase electro fusion welding machine for jointing HDPE pipes and electrofusion fittings up to 315 mm in water supply pipelines. It offers auto and manual fusion with automatic voltage control, and weighs just 14 kg.",
+                "image": "/assets/img/p-eco-315.webp",
+                "children": [],
+                "features": [
+                  "Fittings up to 315 mm diameter",
+                  "Auto and manual fusion modes",
+                  "Automatic voltage control",
+                  "Fusion error shown on display",
+                  "Barcode scanner input",
+                  "Light and portable – 14 kg"
+                ],
+                "specs": {
+                  "Input voltage": "Single phase 230 V AC",
+                  "Frequency": "50/60 Hz",
+                  "Generator required": "5 kVA with AVR control",
+                  "Output voltage": "40 V fixed",
+                  "Power": "2200 VA",
+                  "Current": "70 A",
+                  "Max. diameter": "315 mm",
+                  "Weight": "14 kg",
+                  "Operating temperature": "-10 °C to +45 °C",
+                  "Power cable length": "3 m",
+                  "Fusion cable length": "3 m",
+                  "Fusion process": "Auto / manual",
+                  "Automatic voltage control": "Yes",
+                  "Resistance check": "No",
+                  "Temperature compensation": "No",
+                  "IP rating": "No",
+                  "Fusion error display on screen": "Yes",
+                  "Android app with GPS & data log": "No",
+                  "Data log": "No"
+                },
+                "applications": [
+                  "Water supply",
+                  "Irrigation",
+                  "Service connections"
+                ]
               },
               {
                 "slug": "ef-315",
