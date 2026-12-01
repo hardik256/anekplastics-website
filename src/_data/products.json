@@ -346,14 +346,47 @@
             "name": "Petrol Application",
             "short": "Electro fusion machines for petrol and fuel station pipelines.",
             "description": "Electro fusion machines for petrol and fuel station pipelines. Choose a model below.",
-            "image": "",
+            "image": "/assets/img/p-fustro-90.webp",
             "children": [
               {
-                "slug": "ef-90",
-                "name": "EF 90",
-                "short": "Electro fusion welding machine for petrol and fuel station pipelines.",
-                "description": "EF 90 electro fusion welding machine for jointing HDPE pipes and electrofusion fittings in petrol and fuel station pipelines. Contact us for full specifications and pricing.",
-                "image": "",
+                "slug": "fustro-90",
+                "name": "FUSTRO 90",
+                "short": "Compact electro fusion machine for petrol pipeline fittings up to 90 mm.",
+                "description": "FUSTRO 90 is a compact single-phase electro fusion welding machine for petrol and fuel station pipeline fittings up to 90 mm. It has 8–48 V output, temperature compensation and automatic voltage control, comes in a carry case, and is classified to ISO 13950-2 Class B and ISO 12176-2.",
+                "image": "/assets/img/p-fustro-90.webp",
+                "features": [
+                  "Fittings up to 90 mm diameter",
+                  "8–48 V output for different fitting makes",
+                  "Temperature compensation and automatic voltage control",
+                  "Auto and manual fusion with barcode scanner",
+                  "Light – 10 kg, supplied in a carry case",
+                  "ISO 13950-2 Class B / ISO 12176-2"
+                ],
+                "specs": {
+                  "Input voltage": "Single phase 230 V AC",
+                  "Frequency": "50/60 Hz",
+                  "Generator required": "5 kVA with AVR control",
+                  "Output voltage": "8–48 V",
+                  "Power": "800 VA",
+                  "Current": "20 A",
+                  "Max. diameter": "90 mm",
+                  "Weight": "10 kg",
+                  "Operating temperature": "-10 °C to +45 °C",
+                  "Power cable length": "3 m",
+                  "Fusion cable length": "3 m",
+                  "Fusion process": "Auto / manual",
+                  "Automatic voltage control": "Yes",
+                  "Resistance check": "No",
+                  "Temperature compensation": "Yes",
+                  "IP rating": "No",
+                  "Fusion error display on screen": "Yes",
+                  "Android app with GPS & data log": "No",
+                  "Data log": "Optional",
+                  "Classification": "ISO 13950-2 Class B, ISO 12176-2 (P22US1VAK_X)"
+                },
+                "applications": [
+                  "Petrol / fuel station pipelines"
+                ],
                 "children": []
               }
             ]
