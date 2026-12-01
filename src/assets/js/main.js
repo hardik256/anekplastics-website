@@ -13,7 +13,7 @@
   var product = new URLSearchParams(location.search).get("product");
   if (select && product) {
     for (var i = 0; i < select.options.length; i++) {
-      if (select.options[i].text === product) { select.selectedIndex = i; break; }
+      var t = select.options[i].text; if (t === product || t.indexOf(product + " (") === 0) { select.selectedIndex = i; break; }
     }
   }
 })();

@@ -10,7 +10,7 @@
   <label class="full">Product
     <select name="product" id="product-select">
       <option value="">Select a product (optional)</option>
-      {%- for p in catalog.leaves %}<option>{{ p.name }}</option>{% endfor %}
+      {%- for p in catalog.leaves %}<option>{{ p.name }}{% if p.parent and p.parent.parent %} ({{ p.parent.parent.name }}){% endif %}</option>{% endfor %}
     </select>
   </label>
   <label class="full">Requirement<textarea name="requirement" rows="4" required placeholder="Pipe size, quantity, location…"></textarea></label>

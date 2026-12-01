@@ -33,11 +33,24 @@
 <section class="wrap section">
   <h1>{{ p.name }}</h1>
   <p class="lead narrow">{{ p.description }}</p>
+  {%- if p.children[0].children.length %}
+  {%- for group in p.children %}
+  <div class="group">
+    <h2><a href="{{ group.url }}">{{ group.name }}</a></h2>
+    <div class="cards">
+      {%- for card in group.children %}
+      {% include "product-card.njk" %}
+      {%- endfor %}
+    </div>
+  </div>
+  {%- endfor %}
+  {%- else %}
   <div class="cards">
     {%- for card in p.children %}
     {% include "product-card.njk" %}
     {%- endfor %}
   </div>
+  {%- endif %}
 </section>
 {%- else %}
 <section class="wrap section product">
@@ -58,6 +71,7 @@
   </div>
 </section>
 
+{%- if p.specs or (p.applications and p.applications.length) %}
 <section class="band-light">
   <div class="wrap section split">
     {%- if p.specs %}
@@ -76,6 +90,7 @@
     {%- endif %}
   </div>
 </section>
+{%- endif %}
 
 {%- if p.parent and p.parent.children.length > 1 %}
 <section class="wrap section">

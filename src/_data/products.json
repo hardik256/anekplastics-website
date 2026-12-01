@@ -115,24 +115,83 @@
         "short": "For electrofusion couplers, tees, elbows and saddles.",
         "description": "Electro fusion machines supply controlled power to electrofusion fittings, melting and fusing the fitting to the pipe. Ideal for repairs, tapping saddles and tight trench work.",
         "image": "",
-        "features": [
-          "Barcode / manual parameter entry",
-          "Automatic voltage and time control",
-          "Welding data logging",
-          "Rugged site-ready body"
-        ],
-        "specs": {
-          "Fitting range": "[e.g. 20 mm – 800 mm]",
-          "Output voltage": "[VALUE]",
-          "Input supply": "[VALUE]",
-          "Weight": "[VALUE]"
-        },
-        "applications": [
-          "Gas distribution",
-          "Water service connections",
-          "Pipeline repairs"
-        ],
-        "children": []
+        "children": [
+          {
+            "slug": "water",
+            "name": "Water Application",
+            "short": "Electro fusion machines for water supply pipelines.",
+            "description": "Electro fusion machines for water supply pipelines. Choose a model below.",
+            "image": "",
+            "children": [
+              {
+                "slug": "eco-315",
+                "name": "ECO 315",
+                "short": "Electro fusion welding machine for water supply pipelines.",
+                "description": "ECO 315 electro fusion welding machine for jointing HDPE pipes and electrofusion fittings in water supply pipelines. Contact us for full specifications and pricing.",
+                "image": "",
+                "children": []
+              },
+              {
+                "slug": "ef-315",
+                "name": "EF 315",
+                "short": "Electro fusion welding machine for water supply pipelines.",
+                "description": "EF 315 electro fusion welding machine for jointing HDPE pipes and electrofusion fittings in water supply pipelines. Contact us for full specifications and pricing.",
+                "image": "",
+                "children": []
+              },
+              {
+                "slug": "ef-630",
+                "name": "EF 630",
+                "short": "Electro fusion welding machine for water supply pipelines.",
+                "description": "EF 630 electro fusion welding machine for jointing HDPE pipes and electrofusion fittings in water supply pipelines. Contact us for full specifications and pricing.",
+                "image": "",
+                "children": []
+              }
+            ]
+          },
+          {
+            "slug": "petrol",
+            "name": "Petrol Application",
+            "short": "Electro fusion machines for petrol and fuel station pipelines.",
+            "description": "Electro fusion machines for petrol and fuel station pipelines. Choose a model below.",
+            "image": "",
+            "children": [
+              {
+                "slug": "ef-90",
+                "name": "EF 90",
+                "short": "Electro fusion welding machine for petrol and fuel station pipelines.",
+                "description": "EF 90 electro fusion welding machine for jointing HDPE pipes and electrofusion fittings in petrol and fuel station pipelines. Contact us for full specifications and pricing.",
+                "image": "",
+                "children": []
+              }
+            ]
+          },
+          {
+            "slug": "gas",
+            "name": "Gas Application",
+            "short": "Electro fusion machines for gas distribution pipelines.",
+            "description": "Electro fusion machines for gas distribution pipelines. Choose a model below.",
+            "image": "",
+            "children": [
+              {
+                "slug": "ef-160",
+                "name": "EF 160",
+                "short": "Electro fusion welding machine for gas distribution pipelines.",
+                "description": "EF 160 electro fusion welding machine for jointing HDPE pipes and electrofusion fittings in gas distribution pipelines. Contact us for full specifications and pricing.",
+                "image": "",
+                "children": []
+              },
+              {
+                "slug": "fustro-160",
+                "name": "FUSTRO 160",
+                "short": "Electro fusion welding machine for gas distribution pipelines.",
+                "description": "FUSTRO 160 electro fusion welding machine for jointing HDPE pipes and electrofusion fittings in gas distribution pipelines. Contact us for full specifications and pricing.",
+                "image": "",
+                "children": []
+              }
+            ]
+          }
+        ]
       }
     ]
   }
