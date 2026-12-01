@@ -250,23 +250,6 @@
             ]
           },
           {
-            "slug": "petrol",
-            "name": "Petrol Application",
-            "short": "Electro fusion machines for petrol and fuel station pipelines.",
-            "description": "Electro fusion machines for petrol and fuel station pipelines. Choose a model below.",
-            "image": "",
-            "children": [
-              {
-                "slug": "ef-90",
-                "name": "EF 90",
-                "short": "Electro fusion welding machine for petrol and fuel station pipelines.",
-                "description": "EF 90 electro fusion welding machine for jointing HDPE pipes and electrofusion fittings in petrol and fuel station pipelines. Contact us for full specifications and pricing.",
-                "image": "",
-                "children": []
-              }
-            ]
-          },
-          {
             "slug": "gas",
             "name": "Gas Pipeline Application (HDPE / MDPE Pipe Fittings)",
             "short": "Electro fusion machines for HDPE / MDPE pipe fittings in gas pipelines.",
@@ -355,6 +338,23 @@
                 "applications": [
                   "Gas distribution"
                 ]
+              }
+            ]
+          },
+          {
+            "slug": "petrol",
+            "name": "Petrol Application",
+            "short": "Electro fusion machines for petrol and fuel station pipelines.",
+            "description": "Electro fusion machines for petrol and fuel station pipelines. Choose a model below.",
+            "image": "",
+            "children": [
+              {
+                "slug": "ef-90",
+                "name": "EF 90",
+                "short": "Electro fusion welding machine for petrol and fuel station pipelines.",
+                "description": "EF 90 electro fusion welding machine for jointing HDPE pipes and electrofusion fittings in petrol and fuel station pipelines. Contact us for full specifications and pricing.",
+                "image": "",
+                "children": []
               }
             ]
           }
