@@ -168,10 +168,43 @@
               {
                 "slug": "ef-315",
                 "name": "EF 315",
-                "short": "Electro fusion welding machine for water supply pipelines.",
-                "description": "EF 315 electro fusion welding machine for jointing HDPE pipes and electrofusion fittings in water supply pipelines. Contact us for full specifications and pricing.",
-                "image": "",
-                "children": []
+                "short": "Universal 8–48 V electro fusion machine for water pipelines up to 315 mm.",
+                "description": "EF 315 is a single-phase electro fusion welding machine with 8–48 V variable output, so it works with electrofusion fittings of different makes up to 315 mm. Temperature compensation and automatic voltage control give consistent joints; it is classified to ISO 13950-2 Class B and ISO 12176-2.",
+                "image": "/assets/img/p-ef-315.webp",
+                "children": [],
+                "features": [
+                  "Fittings up to 315 mm diameter",
+                  "8–48 V variable output for different fitting makes",
+                  "Temperature compensation",
+                  "Automatic voltage control",
+                  "Auto and manual fusion with barcode scanner input",
+                  "ISO 13950-2 Class B / ISO 12176-2"
+                ],
+                "specs": {
+                  "Input voltage": "Single phase 230 V AC",
+                  "Frequency": "50/60 Hz",
+                  "Generator required": "5 kVA with AVR control",
+                  "Output voltage": "8–48 V",
+                  "Power": "2200 VA",
+                  "Current": "70 A",
+                  "Max. diameter": "315 mm",
+                  "Weight": "14 kg",
+                  "Operating temperature": "-10 °C to +45 °C",
+                  "Power cable length": "3 m",
+                  "Fusion cable length": "3 m",
+                  "Fusion process": "Auto / manual",
+                  "Automatic voltage control": "Yes",
+                  "Resistance check": "No",
+                  "Temperature compensation": "Yes",
+                  "IP rating": "No",
+                  "Fusion error display on screen": "Yes",
+                  "Android app with GPS & data log": "No",
+                  "Data log": "Optional",
+                  "Classification": "ISO 13950-2 Class B, ISO 12176-2 (P23US1VAK_X)"
+                },
+                "applications": [
+                  "Water supply"
+                ]
               },
               {
                 "slug": "ef-630",
