@@ -13,5 +13,6 @@
     "postalCode": "400056",
     "country": "IN"
   },
-  "formEndpoint": "https://formsubmit.co/sales@anekplastics.com"
+  "formEndpoint": "https://api.web3forms.com/submit",
+  "formKey": "8494deca-d5ec-4741-bd2f-8ea6ceeb24d1"
 }

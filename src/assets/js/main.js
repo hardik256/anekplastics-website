@@ -35,3 +35,25 @@
     setInterval(function () { if (!paused && !document.hidden) go(i + 1); }, 5000);
   }
 })();
+
+// Enquiry form: send in the background and stay on our own site
+(function () {
+  var form = document.getElementById("enquiry-form");
+  if (!form || !window.fetch) return;
+  var msg = document.getElementById("form-msg");
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var btn = form.querySelector('button[type="submit"]');
+    btn.disabled = true; btn.textContent = "Sending…"; msg.textContent = "";
+    fetch(form.action, { method: "POST", headers: { Accept: "application/json" }, body: new FormData(form) })
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        if (d.success) { window.location.href = "/thank-you/"; }
+        else { throw new Error(d.message || "failed"); }
+      })
+      .catch(function () {
+        msg.textContent = "Sorry, your enquiry could not be sent. Please call or WhatsApp us, or email sales@anekplastics.com.";
+        btn.disabled = false; btn.textContent = "Submit Enquiry";
+      });
+  });
+})();

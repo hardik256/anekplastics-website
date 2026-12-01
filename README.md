@@ -36,7 +36,7 @@ Add an entry to `products.json` (top level = a menu category). To nest products 
 
 ## Contact form
 
-The form posts to FormSubmit (`site.json → formEndpoint`), which emails each enquiry to sales@anekplastics.com. The very first submission sends an activation email to that inbox – click **Activate** once.
+The form sends enquiries through Web3Forms (`site.json → formKey`), which emails them to sales@anekplastics.com. The access key is safe to keep public.
 
 ## Run locally
 

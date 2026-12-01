@@ -1,9 +1,9 @@
-<form class="form" action="{{ site.formEndpoint }}" method="POST">
-  <input type="hidden" name="_subject" value="New website enquiry – {{ site.name }}">
-  <input type="hidden" name="_template" value="table">
-  <input type="hidden" name="_captcha" value="false">
-  <input type="hidden" name="_next" value="{{ site.url }}/thank-you/">
-  <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<form class="form" id="enquiry-form" action="{{ site.formEndpoint }}" method="POST">
+  <input type="hidden" name="access_key" value="{{ site.formKey }}">
+  <input type="hidden" name="subject" value="New website enquiry – {{ site.name }}">
+  <input type="hidden" name="from_name" value="{{ site.name }} website">
+  <input type="hidden" name="redirect" value="{{ site.url }}/thank-you/">
+  <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
   <label>Name<input type="text" name="name" required autocomplete="name"></label>
   <label>Phone<input type="tel" name="phone" required autocomplete="tel" pattern="[0-9+ \-]{8,15}"></label>
   <label class="full">Email<input type="email" name="email" required autocomplete="email"></label>
@@ -15,4 +15,5 @@
   </label>
   <label class="full">Requirement<textarea name="requirement" rows="4" required placeholder="Pipe size, quantity, location…"></textarea></label>
   <button class="btn btn-accent full" type="submit">Submit Enquiry</button>
+  <p class="form-msg full" id="form-msg" role="status" aria-live="polite"></p>
 </form>

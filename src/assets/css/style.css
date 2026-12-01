@@ -163,3 +163,5 @@ img{max-width:100%;height:auto;display:block}
 .intro-in{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:32px 48px;align-items:center;padding-top:56px;padding-bottom:56px}
 .intro h1{margin:0;font-size:clamp(28px,3.4vw,42px)}
 .logo img{height:44px;width:auto}
+.form-msg{margin:0;font-size:14px;color:#B42318}
+.form-msg:empty{display:none}
