@@ -271,15 +271,48 @@
             "name": "Gas Pipeline Application (HDPE / MDPE Pipe Fittings)",
             "short": "Electro fusion machines for HDPE / MDPE pipe fittings in gas pipelines.",
             "description": "Electro fusion machines for HDPE / MDPE pipe fittings in gas pipelines. Choose a model below.",
-            "image": "",
+            "image": "/assets/img/p-ef-160.webp",
             "children": [
               {
                 "slug": "ef-160",
                 "name": "EF 160",
-                "short": "Electro fusion welding machine for gas distribution pipelines.",
-                "description": "EF 160 electro fusion welding machine for jointing HDPE pipes and electrofusion fittings in gas distribution pipelines. Contact us for full specifications and pricing.",
-                "image": "",
-                "children": []
+                "short": "Portable electro fusion machine for HDPE / MDPE gas pipe fittings up to 160 mm.",
+                "description": "EF 160 is a compact single-phase electro fusion welding machine for HDPE / MDPE gas pipe fittings up to 160 mm. It has 8–48 V output, temperature compensation and automatic voltage control, comes in a carry case, and is classified to ISO 13950-2 Class B and ISO 12176-2.",
+                "image": "/assets/img/p-ef-160.webp",
+                "children": [],
+                "features": [
+                  "Fittings up to 160 mm diameter",
+                  "8–48 V output for different fitting makes",
+                  "Temperature compensation and automatic voltage control",
+                  "Auto and manual fusion with barcode scanner",
+                  "Supplied in a rugged carry case",
+                  "ISO 13950-2 Class B / ISO 12176-2"
+                ],
+                "specs": {
+                  "Input voltage": "Single phase 230 V AC",
+                  "Frequency": "50/60 Hz",
+                  "Generator required": "5 kVA with AVR control",
+                  "Output voltage": "8–48 V",
+                  "Power": "1600 VA",
+                  "Current": "50 A",
+                  "Max. diameter": "160 mm",
+                  "Weight": "14 kg",
+                  "Operating temperature": "-10 °C to +45 °C",
+                  "Power cable length": "3 m",
+                  "Fusion cable length": "3 m",
+                  "Fusion process": "Auto / manual",
+                  "Automatic voltage control": "Yes",
+                  "Resistance check": "No",
+                  "Temperature compensation": "Yes",
+                  "IP rating": "No",
+                  "Fusion error display on screen": "Yes",
+                  "Android app with GPS & data log": "No",
+                  "Data log": "Optional",
+                  "Classification": "ISO 13950-2 Class B, ISO 12176-2 (P22US1VAK X)"
+                },
+                "applications": [
+                  "Gas distribution"
+                ]
               },
               {
                 "slug": "fustro-160",
