@@ -118,9 +118,9 @@
         "children": [
           {
             "slug": "water",
-            "name": "Water Application",
-            "short": "Electro fusion machines for water supply pipelines.",
-            "description": "Electro fusion machines for water supply pipelines. Choose a model below.",
+            "name": "Water Pipeline Application (HDPE Pipe Fittings)",
+            "short": "Electro fusion machines for HDPE pipe fittings in water pipelines.",
+            "description": "Electro fusion machines for HDPE pipe fittings in water pipelines. Choose a model below.",
             "image": "/assets/img/p-eco-315.webp",
             "children": [
               {
@@ -268,9 +268,9 @@
           },
           {
             "slug": "gas",
-            "name": "Gas Application",
-            "short": "Electro fusion machines for gas distribution pipelines.",
-            "description": "Electro fusion machines for gas distribution pipelines. Choose a model below.",
+            "name": "Gas Pipeline Application (HDPE / MDPE Pipe Fittings)",
+            "short": "Electro fusion machines for HDPE / MDPE pipe fittings in gas pipelines.",
+            "description": "Electro fusion machines for HDPE / MDPE pipe fittings in gas pipelines. Choose a model below.",
             "image": "",
             "children": [
               {
