@@ -53,28 +53,49 @@
   {
     "slug": "hdpe-dwc-pipe",
     "name": "HDPE DWC Pipe",
-    "short": "Double wall corrugated pipe for sewerage, drainage and cable protection.",
-    "description": "HDPE Double Wall Corrugated (DWC) pipes with a smooth inner wall and a corrugated outer wall, giving high ring stiffness at low weight for sewerage, storm water drainage and underground cable protection.",
+    "short": "Double wall corrugated pipes for drainage, sewerage and electrical conduit.",
+    "description": "HDPE Double Wall Corrugated (DWC) pipes with a smooth inner wall and a corrugated outer wall, giving high strength at low weight. Available for drainage & sewerage and for electrical conduit applications.",
     "image": "/assets/img/p-hdpe-dwc-pipe.webp",
-    "features": [
-      "High ring stiffness, low weight",
-      "Smooth inner wall for better flow",
-      "Easy socket / coupler jointing",
-      "Resistant to soil chemicals"
-    ],
-    "specs": {
-      "Material": "HDPE",
-      "Size range": "[e.g. 75 mm – 1000 mm]",
-      "Stiffness class": "[e.g. SN4 / SN8]",
-      "Standard": "[e.g. IS 16098]"
-    },
-    "applications": [
-      "Sewerage",
-      "Storm water drainage",
-      "Cable protection",
-      "Culverts"
-    ],
-    "children": []
+    "children": [
+      {
+        "slug": "drainage-sewerage-pipes",
+        "name": "Drainage & Sewerage Pipes (IS 16098-Part 2)",
+        "short": "Non-pressure HDPE DWC pipes for drainage and sewerage, as per IS 16098 Part 2.",
+        "description": "DWC piping systems for non-pressure drainage and sewerage, made from HDPE for high chemical resistance, abrasion resistance and flexibility. Manufactured as per IS 16098 Part 2, in sizes 75 mm to 800 mm ID, stiffness class SN 4 and SN 8.",
+        "body": [
+          "DWC Piping Systems for Non Pressure, Drainage and Sewerage are excellent solutions for drainage applications. These plastic drainage pipes are made from HDPE (polyethylene), which makes them suitable for high chemical resistance, abrasion resistance and flexibility.",
+          "These pipes are manufactured as per <strong>IS 16098-Part 2</strong> with a smooth internal surface (which reduces friction, allows efficient flow of liquids and prevents blockages) and a corrugated external surface (which provides superior strength and load-bearing capacity)."
+        ],
+        "image": "/assets/img/p-dwc-drainage.webp",
+        "features": [
+          "Smooth inner surface – efficient flow, prevents blockages",
+          "Corrugated outer wall – superior strength and load-bearing",
+          "High chemical and abrasion resistance",
+          "Flexible HDPE construction",
+          "Regular and rodent repellent types"
+        ],
+        "specs": {
+          "Standard": "IS 16098-Part 2",
+          "Sizes": "75 mm ID to 800 mm ID",
+          "Stiffness class": "SN 4 & SN 8",
+          "Type": "Regular and Rodent Repellent",
+          "End connection": "Plain and Socketed End – Rubber Ring Joint"
+        },
+        "applications": [
+          "Drainage",
+          "Sewerage"
+        ],
+        "children": []
+      },
+      {
+        "slug": "electrical-conduit-pipes",
+        "name": "Electrical Conduit Pipes (IS 16205: Part 24)",
+        "short": "HDPE DWC conduit pipes for electrical cabling, as per IS 16205: Part 24.",
+        "description": "HDPE double wall corrugated conduit pipes for protecting electrical cables, as per IS 16205: Part 24. Contact us for sizes and specifications.",
+        "image": "/assets/img/p-hdpe-dwc-pipe.webp",
+        "children": []
+      }
+    ]
   },
   {
     "slug": "welding-machine",

@@ -73,7 +73,11 @@
   <div class="product-info">
     {%- if p.parent %}<span class="eyebrow">{{ p.parent.name }}</span>{% endif %}
     <h1>{{ p.name }}</h1>
+    {%- if p.body %}
+    {%- for para in p.body %}<p class="{{ 'lead' if loop.first }}">{{ para | safe }}</p>{% endfor %}
+    {%- else %}
     <p class="lead">{{ p.description }}</p>
+    {%- endif %}
     {%- if p.features and p.features.length %}
     <ul class="ticks">{% for f in p.features %}<li>{{ f }}</li>{% endfor %}</ul>
     {%- endif %}
