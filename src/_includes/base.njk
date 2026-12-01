@@ -53,7 +53,7 @@
         <div class="mega">
           <ul class="wrap mega-cats">
             {%- for cat in catalog.tree %}
-            <li>
+            <li{% if loop.first %} class="active"{% endif %}>
               <a href="{{ cat.url }}" class="mega-cat">{{ cat.name }}</a>
               <div class="mega-sub">
                 {%- set items = cat.children if cat.children.length else [cat] %}

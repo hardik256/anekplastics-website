@@ -57,3 +57,27 @@
       });
   });
 })();
+
+// Mega menu: keep the last category you pointed at selected, and close only
+// after the mouse has left the whole menu for a moment
+(function () {
+  var item = document.querySelector(".has-mega");
+  if (!item) return;
+  var cats = item.querySelectorAll(".mega-cats > li");
+  var timer;
+  function select(li) { cats.forEach(function (c) { c.classList.toggle("active", c === li); }); }
+  cats.forEach(function (li) {
+    var link = li.querySelector(".mega-cat");
+    var t;
+    // short delay so crossing other categories on the way to the products
+    // on the right does not switch the selection
+    link.addEventListener("mouseenter", function () { t = setTimeout(function () { select(li); }, 180); });
+    link.addEventListener("mouseleave", function () { clearTimeout(t); });
+    link.addEventListener("focus", function () { select(li); });
+  });
+  item.addEventListener("mouseenter", function () { clearTimeout(timer); item.classList.add("open"); });
+  item.addEventListener("mouseleave", function () {
+    clearTimeout(timer);
+    timer = setTimeout(function () { item.classList.remove("open"); }, 350);
+  });
+})();
