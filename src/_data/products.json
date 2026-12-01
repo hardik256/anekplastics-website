@@ -317,10 +317,44 @@
               {
                 "slug": "fustro-160",
                 "name": "FUSTRO 160",
-                "short": "Electro fusion welding machine for gas distribution pipelines.",
-                "description": "FUSTRO 160 electro fusion welding machine for jointing HDPE pipes and electrofusion fittings in gas distribution pipelines. Contact us for full specifications and pricing.",
-                "image": "",
-                "children": []
+                "short": "Advanced electro fusion machine with data log and Android GPS app, for gas fittings up to 160 mm.",
+                "description": "FUSTRO 160 is an advanced single-phase electro fusion welding machine for HDPE / MDPE gas pipe fittings up to 160 mm. It adds resistance check, IP rating, data logging and an Android app with GPS and data log to the EF 160 feature set, and is classified to ISO 13950-2 Class B and ISO 12176-2.",
+                "image": "/assets/img/p-fustro-160.webp",
+                "children": [],
+                "features": [
+                  "Fittings up to 160 mm diameter",
+                  "Android app with GPS and data log",
+                  "Built-in data logging",
+                  "Resistance check before fusion",
+                  "IP-rated body",
+                  "Temperature compensation and automatic voltage control",
+                  "ISO 13950-2 Class B / ISO 12176-2"
+                ],
+                "specs": {
+                  "Input voltage": "Single phase 230 V AC",
+                  "Frequency": "50/60 Hz",
+                  "Generator required": "5 kVA with AVR control",
+                  "Output voltage": "8–48 V",
+                  "Power": "1600 VA",
+                  "Current": "50 A",
+                  "Max. diameter": "160 mm",
+                  "Weight": "14 kg",
+                  "Operating temperature": "-10 °C to +45 °C",
+                  "Power cable length": "3 m",
+                  "Fusion cable length": "3 m",
+                  "Fusion process": "Auto / manual",
+                  "Automatic voltage control": "Yes",
+                  "Resistance check": "Yes",
+                  "Temperature compensation": "Yes",
+                  "IP rating": "Yes",
+                  "Fusion error display on screen": "Yes",
+                  "Android app with GPS & data log": "Yes",
+                  "Data log": "Yes",
+                  "Classification": "ISO 13950-2 Class B, ISO 12176-2 (P22US1VAKDX)"
+                },
+                "applications": [
+                  "Gas distribution"
+                ]
               }
             ]
           }
