@@ -85,7 +85,14 @@
           "Drainage",
           "Sewerage"
         ],
-        "children": []
+        "children": [],
+        "gallery": [
+          {
+            "src": "/assets/img/p-dwc-drainage-2.webp",
+            "zoom": "/assets/img/p-dwc-drainage-2-lg.webp",
+            "alt": "HDPE DWC drainage pipe with socketed end"
+          }
+        ]
       },
       {
         "slug": "electrical-conduit-pipes",

@@ -177,3 +177,5 @@ img{max-width:100%;height:auto;display:block}
 .lightbox img{display:block;width:min(96vw,calc(94vh * 1.4));height:auto;max-height:94vh;object-fit:contain;border-radius:10px;cursor:zoom-out}
 .lightbox-close{position:fixed;top:16px;right:16px;width:48px;height:48px;border:0;border-radius:50%;background:#fff;color:var(--navy);cursor:pointer;display:flex;align-items:center;justify-content:center}
 body.no-scroll{overflow:hidden}
+.gallery-img{margin-top:16px;background:#fff;border:1px solid var(--line)}
+.lightbox img{background:#fff}

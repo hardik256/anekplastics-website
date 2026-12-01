@@ -82,13 +82,20 @@
   });
 })();
 
-// Product photo zoom: click to enlarge, Esc / click / close button to exit
+// Product photo zoom: click any product photo to enlarge; Esc / click / close button to exit
 (function () {
-  var btn = document.querySelector("[data-zoom]");
+  var btns = document.querySelectorAll("[data-zoom]");
   var box = document.getElementById("lightbox");
-  if (!btn || !box || !box.showModal) return;
-  function close() { box.close(); }
-  btn.addEventListener("click", function () { box.showModal(); document.body.classList.add("no-scroll"); });
-  box.addEventListener("close", function () { document.body.classList.remove("no-scroll"); btn.focus(); });
-  box.addEventListener("click", close); // click on the photo or the dark area closes it
+  if (!btns.length || !box || !box.showModal) return;
+  var big = box.querySelector("img"), last;
+  btns.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      last = btn;
+      var img = btn.querySelector("img");
+      big.src = btn.getAttribute("data-zoom"); big.alt = img ? img.alt : "";
+      box.showModal(); document.body.classList.add("no-scroll");
+    });
+  });
+  box.addEventListener("close", function () { document.body.classList.remove("no-scroll"); if (last) last.focus(); });
+  box.addEventListener("click", function () { box.close(); });
 })();
