@@ -209,10 +209,43 @@
               {
                 "slug": "ef-630",
                 "name": "EF 630",
-                "short": "Electro fusion welding machine for water supply pipelines.",
-                "description": "EF 630 electro fusion welding machine for jointing HDPE pipes and electrofusion fittings in water supply pipelines. Contact us for full specifications and pricing.",
-                "image": "",
-                "children": []
+                "short": "High-power electro fusion machine for water pipelines up to 630 mm.",
+                "description": "EF 630 is a single-phase electro fusion welding machine for large-diameter water pipelines, welding electrofusion fittings up to 630 mm. With 4500 VA power, 8–48 V / 8–80 V output and temperature compensation, it is classified to ISO 13950-2 Class B and ISO 12176-2.",
+                "image": "/assets/img/p-ef-630.webp",
+                "children": [],
+                "features": [
+                  "Fittings up to 630 mm diameter",
+                  "8–48 V / 8–80 V output for different fitting makes",
+                  "4500 VA power, 100 A output",
+                  "Temperature compensation and automatic voltage control",
+                  "Auto and manual fusion with barcode scanner",
+                  "ISO 13950-2 Class B / ISO 12176-2"
+                ],
+                "specs": {
+                  "Input voltage": "Single phase 230 V AC",
+                  "Frequency": "50/60 Hz",
+                  "Generator required": "5 kVA with AVR control",
+                  "Output voltage": "8–48 V / 8–80 V",
+                  "Power": "4500 VA",
+                  "Current": "100 A",
+                  "Max. diameter": "630 mm",
+                  "Weight": "18 kg",
+                  "Operating temperature": "-10 °C to +45 °C",
+                  "Power cable length": "3 m",
+                  "Fusion cable length": "3 m",
+                  "Fusion process": "Auto / manual",
+                  "Automatic voltage control": "Yes",
+                  "Resistance check": "No",
+                  "Temperature compensation": "Yes",
+                  "IP rating": "No",
+                  "Fusion error display on screen": "Yes",
+                  "Android app with GPS & data log": "No",
+                  "Data log": "Optional",
+                  "Classification": "ISO 13950-2 Class B, ISO 12176-2 (P25US1VAK_X / P25US2VAK_X)"
+                },
+                "applications": [
+                  "Water supply"
+                ]
               }
             ]
           },
