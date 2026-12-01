@@ -24,6 +24,7 @@ Add an entry to `products.json` (top level = a menu category). To nest products 
   "short": "One line shown on cards and in the menu.",
   "description": "Two or three lines shown on the product page.",
   "image": "/assets/img/p-hdpe-coils.webp",
+  "zoom": "/assets/img/p-hdpe-coils-lg.webp",
   "brochure": "/assets/pdf/hdpe-coils.pdf",
   "features": ["Feature 1", "Feature 2"],
   "specs": { "Size range": "20–110 mm", "Material": "PE100" },
@@ -31,6 +32,8 @@ Add an entry to `products.json` (top level = a menu category). To nest products 
   "children": []
 }
 ```
+
+`zoom` (optional) is a larger photo shown when the product image is clicked; without it the normal image is enlarged.
 
 `slug` becomes the page address (`/products/hdpe-coils/`) – lowercase, hyphens, never change it once live.
 

@@ -81,3 +81,14 @@
     timer = setTimeout(function () { item.classList.remove("open"); }, 350);
   });
 })();
+
+// Product photo zoom: click to enlarge, Esc / click / close button to exit
+(function () {
+  var btn = document.querySelector("[data-zoom]");
+  var box = document.getElementById("lightbox");
+  if (!btn || !box || !box.showModal) return;
+  function close() { box.close(); }
+  btn.addEventListener("click", function () { box.showModal(); document.body.classList.add("no-scroll"); });
+  box.addEventListener("close", function () { document.body.classList.remove("no-scroll"); btn.focus(); });
+  box.addEventListener("click", close); // click on the photo or the dark area closes it
+})();

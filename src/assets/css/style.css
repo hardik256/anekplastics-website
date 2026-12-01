@@ -165,3 +165,15 @@ img{max-width:100%;height:auto;display:block}
 .group{margin-top:48px}
 .group h2{font-size:24px;margin-bottom:0}
 .group h2 a{color:var(--navy)}
+
+/* product photo zoom */
+.zoom-btn{all:unset;display:block;position:relative;cursor:zoom-in;border-radius:14px;overflow:hidden}
+.zoom-btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.zoom-btn img{width:100%;transition:transform .25s}
+.zoom-btn:hover img{transform:scale(1.03)}
+.zoom-hint{position:absolute;right:12px;bottom:12px;display:flex;align-items:center;gap:6px;background:rgba(15,42,68,.82);color:#fff;font-size:13px;padding:6px 10px;border-radius:999px}
+.lightbox{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh;overflow:visible}
+.lightbox::backdrop{background:rgba(8,18,30,.88)}
+.lightbox img{display:block;width:min(96vw,calc(94vh * 1.4));height:auto;max-height:94vh;object-fit:contain;border-radius:10px;cursor:zoom-out}
+.lightbox-close{position:fixed;top:16px;right:16px;width:48px;height:48px;border:0;border-radius:50%;background:#fff;color:var(--navy);cursor:pointer;display:flex;align-items:center;justify-content:center}
+body.no-scroll{overflow:hidden}

@@ -245,7 +245,8 @@
                 },
                 "applications": [
                   "Water supply"
-                ]
+                ],
+                "zoom": "/assets/img/p-ef-630-lg.webp"
               }
             ]
           },
@@ -295,7 +296,8 @@
                 },
                 "applications": [
                   "Gas distribution"
-                ]
+                ],
+                "zoom": "/assets/img/p-ef-160-lg.webp"
               },
               {
                 "slug": "fustro-160",
@@ -337,7 +339,8 @@
                 },
                 "applications": [
                   "Gas distribution"
-                ]
+                ],
+                "zoom": "/assets/img/p-fustro-160-lg.webp"
               }
             ]
           },
