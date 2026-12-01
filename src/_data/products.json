@@ -13,9 +13,9 @@
     ],
     "specs": {
       "Material": "PE80 / PE100",
-      "Size range": "[e.g. 20 mm – 630 mm]",
-      "Pressure class": "[e.g. PN 2.5 – PN 16]",
-      "Standard": "[e.g. IS 4984]"
+      "Size range": "20 mm – 1600 mm",
+      "Pressure class": "PN 2.5 – PN 20",
+      "Standard": "IS 4984, IS 14333"
     },
     "applications": [
       "Water supply",
