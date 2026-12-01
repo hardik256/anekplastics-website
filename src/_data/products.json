@@ -97,10 +97,35 @@
       {
         "slug": "electrical-conduit-pipes",
         "name": "Electrical Conduit Pipes (IS 16205: Part 24)",
-        "short": "HDPE DWC conduit pipes for electrical cabling, as per IS 16205: Part 24.",
-        "description": "HDPE double wall corrugated conduit pipes for protecting electrical cables, as per IS 16205: Part 24. Contact us for sizes and specifications.",
+        "short": "HDPE DWC conduit pipes for electric and telecom cable protection, as per IS 16205: Part 24.",
+        "description": "HDPE double wall corrugated conduit pipes for electric, telecommunication and other cable protection, as per IS 16205: Part 24. Sizes 40 mm to 315 mm OD; anti-rodent, UV protected and non-flame propagating.",
         "image": "/assets/img/p-hdpe-dwc-pipe.webp",
-        "children": []
+        "children": [],
+        "body": [
+          "HDPE Double Wall Corrugated conduit pipes are ideal for electric, telecommunication and other cable protection. These are manufactured as per <strong>IS 16205: Part 24</strong>.",
+          "Pipes are manufactured from high-density polyethylene (HDPE). They are lightweight due to the corrugation of the outer layer and the smoothness of the inner layer. The inner smooth wall facilitates easy cable insertion. Due to their excellent mechanical properties they can withstand heavy external loads when properly buried and backfilled."
+        ],
+        "features": [
+          "Smooth inner wall for easy cable insertion",
+          "Lightweight corrugated outer layer",
+          "Withstands heavy external loads when buried",
+          "Anti-rodent",
+          "UV protected",
+          "Non-flame propagating"
+        ],
+        "specs": {
+          "Standard": "IS 16205: Part 24",
+          "Sizes": "40 mm OD to 315 mm OD",
+          "Standard length": "Coils for 40, 50 and 63 mm | 6 m lengths from 75 mm OD",
+          "Anti-rodent": "Yes",
+          "UV protected": "Yes",
+          "Non-flame propagating": "Yes"
+        },
+        "applications": [
+          "Electrical cables",
+          "Telecommunication cables",
+          "Other cable protection"
+        ]
       }
     ]
   },
