@@ -1,0 +1,90 @@
+---js
+{
+  layout: "base.njk",
+  pagination: { data: "catalog.all", size: 1, alias: "p" },
+  permalink: (data) => data.p.url,
+  eleventyComputed: {
+    title: (data) => data.p.name,
+    description: (data) => `${data.p.short} ${data.p.name} supplier in Mumbai, India – ${data.site.name}. Send your requirement for a quote.`,
+    schema: (data) => {
+      const p = data.p, site = data.site;
+      const crumbs = [{ name: "Products", url: "/products/" }, ...p.breadcrumbs, { name: p.name, url: p.url }];
+      return {
+        "@context": "https://schema.org",
+        "@graph": [
+          { "@type": "Product", name: p.name, description: p.description, url: site.url + p.url,
+            image: site.url + (p.image || "/assets/img/og.png"),
+            brand: { "@type": "Brand", name: site.name } },
+          { "@type": "BreadcrumbList", itemListElement: crumbs.map((c, i) => ({
+            "@type": "ListItem", position: i + 1, name: c.name, item: site.url + c.url })) }
+        ]
+      };
+    }
+  }
+}
+---
+<nav class="wrap crumbs" aria-label="Breadcrumb">
+  <a href="/">Home</a><span>/</span><a href="/products/">Products</a>
+  {%- for b in p.breadcrumbs %}<span>/</span><a href="{{ b.url }}">{{ b.name }}</a>{% endfor %}
+  <span>/</span><span aria-current="page">{{ p.name }}</span>
+</nav>
+
+{%- if p.children.length %}
+<section class="wrap section">
+  <h1>{{ p.name }}</h1>
+  <p class="lead narrow">{{ p.description }}</p>
+  <div class="cards">
+    {%- for card in p.children %}
+    {% include "product-card.njk" %}
+    {%- endfor %}
+  </div>
+</section>
+{%- else %}
+<section class="wrap section product">
+  <div class="product-media">
+    <img src="{{ p.image or '/assets/img/placeholder.svg' }}" alt="{{ p.name }}" width="560" height="420">
+  </div>
+  <div class="product-info">
+    {%- if p.parent %}<span class="eyebrow">{{ p.parent.name }}</span>{% endif %}
+    <h1>{{ p.name }}</h1>
+    <p class="lead">{{ p.description }}</p>
+    {%- if p.features and p.features.length %}
+    <ul class="ticks">{% for f in p.features %}<li>{{ f }}</li>{% endfor %}</ul>
+    {%- endif %}
+    <div class="actions">
+      <a class="btn btn-accent" href="/contact/?product={{ p.name | urlencode }}">Enquire about this product</a>
+      {%- if p.brochure %}<a class="btn btn-outline" href="{{ p.brochure }}">Download brochure (PDF)</a>{% endif %}
+    </div>
+  </div>
+</section>
+
+<section class="band-light">
+  <div class="wrap section split">
+    {%- if p.specs %}
+    <div>
+      <h2>Technical specifications</h2>
+      <div class="table-wrap"><table class="specs"><tbody>
+        {%- for k, v in p.specs %}<tr><th scope="row">{{ k }}</th><td>{{ v }}</td></tr>{% endfor %}
+      </tbody></table></div>
+    </div>
+    {%- endif %}
+    {%- if p.applications and p.applications.length %}
+    <div>
+      <h2>Applications</h2>
+      <ul class="chips">{% for a in p.applications %}<li>{{ a }}</li>{% endfor %}</ul>
+    </div>
+    {%- endif %}
+  </div>
+</section>
+
+{%- if p.parent and p.parent.children.length > 1 %}
+<section class="wrap section">
+  <h2>Other {{ p.parent.name | lower }} products</h2>
+  <div class="cards">
+    {%- for card in p.parent.children %}{% if card.slug != p.slug %}
+    {% include "product-card.njk" %}
+    {%- endif %}{% endfor %}
+  </div>
+</section>
+{%- endif %}
+{%- endif %}

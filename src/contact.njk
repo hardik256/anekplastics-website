@@ -1,0 +1,21 @@
+---
+layout: base.njk
+permalink: /contact/
+title: Contact Us – Get a Quote
+description: "Contact Anek Plastics, Mumbai for HDPE pipes, PLB ducts, DWC pipes and welding machines. Call, WhatsApp or send your requirement online."
+---
+<nav class="wrap crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><span aria-current="page">Contact</span></nav>
+<section class="wrap section split">
+  <div>
+    <h1>Contact us</h1>
+    <p class="lead">Send your requirement and our team will reply by email or phone.</p>
+    <address class="contact-block">
+      <strong>{{ site.name }}</strong>
+      <span>{{ site.address.street }}, {{ site.address.city }}, {{ site.address.region }} {{ site.address.postalCode }}</span>
+      <a href="tel:{{ site.phone | replace(' ', '') }}">{{ site.phone }}</a>
+      <a href="https://wa.me/{{ site.whatsapp }}">WhatsApp us</a>
+      <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+    </address>
+  </div>
+  {% include "enquiry-form.njk" %}
+</section>

@@ -1,0 +1,139 @@
+[
+  {
+    "slug": "hdpe-pipes",
+    "name": "HDPE Pipes",
+    "short": "For water supply, irrigation and industrial pipelines.",
+    "description": "High-density polyethylene (HDPE) pipes for potable water supply, irrigation, industrial and process pipelines. Light, flexible, corrosion-free and joined by butt fusion or electrofusion for leak-free joints.",
+    "image": "/assets/img/p-hdpe-pipes.webp",
+    "features": [
+      "Corrosion and chemical resistant",
+      "Flexible and light, easy to lay",
+      "Leak-free fusion-welded joints",
+      "Long service life"
+    ],
+    "specs": {
+      "Material": "PE80 / PE100",
+      "Size range": "[e.g. 20 mm – 630 mm]",
+      "Pressure class": "[e.g. PN 2.5 – PN 16]",
+      "Standard": "[e.g. IS 4984]"
+    },
+    "applications": [
+      "Water supply",
+      "Irrigation",
+      "Industrial pipelines",
+      "Mining"
+    ],
+    "children": []
+  },
+  {
+    "slug": "hdpe-plb-duct",
+    "name": "HDPE PLB Duct",
+    "short": "Permanently lubricated duct for optical fibre and telecom cables.",
+    "description": "HDPE Permanently Lubricated (PLB) ducts with a silicone inner layer that lowers friction, so optical fibre and telecom cables can be blown or pulled over long lengths.",
+    "image": "/assets/img/p-hdpe-plb-duct.webp",
+    "features": [
+      "Silicone-lubricated inner layer",
+      "Long cable blowing lengths",
+      "Supplied in long coils",
+      "Colour-coded options"
+    ],
+    "specs": {
+      "Material": "HDPE",
+      "Sizes": "[e.g. 32/26 mm, 40/33 mm, 50/42 mm]",
+      "Coil length": "[e.g. 500 m – 1000 m]",
+      "Standard": "[e.g. TEC GR]"
+    },
+    "applications": [
+      "Optical fibre networks",
+      "Telecom",
+      "Power cable protection"
+    ],
+    "children": []
+  },
+  {
+    "slug": "hdpe-dwc-pipe",
+    "name": "HDPE DWC Pipe",
+    "short": "Double wall corrugated pipe for sewerage, drainage and cable protection.",
+    "description": "HDPE Double Wall Corrugated (DWC) pipes with a smooth inner wall and a corrugated outer wall, giving high ring stiffness at low weight for sewerage, storm water drainage and underground cable protection.",
+    "image": "/assets/img/p-hdpe-dwc-pipe.webp",
+    "features": [
+      "High ring stiffness, low weight",
+      "Smooth inner wall for better flow",
+      "Easy socket / coupler jointing",
+      "Resistant to soil chemicals"
+    ],
+    "specs": {
+      "Material": "HDPE",
+      "Size range": "[e.g. 75 mm – 1000 mm]",
+      "Stiffness class": "[e.g. SN4 / SN8]",
+      "Standard": "[e.g. IS 16098]"
+    },
+    "applications": [
+      "Sewerage",
+      "Storm water drainage",
+      "Cable protection",
+      "Culverts"
+    ],
+    "children": []
+  },
+  {
+    "slug": "welding-machine",
+    "name": "Welding Machine",
+    "short": "Butt fusion and electro fusion machines for jointing HDPE pipes.",
+    "description": "Welding machines for jointing HDPE and PP pipes and fittings on site and in workshops, with tools and spares support.",
+    "image": "/assets/img/p-welding-machine.webp",
+    "children": [
+      {
+        "slug": "butt-fusion-machines",
+        "name": "Butt Fusion Machines",
+        "short": "For jointing HDPE pipes end to end.",
+        "description": "Butt fusion machines heat the two pipe ends against a heater plate and press them together to form a joint as strong as the pipe itself. Manual and hydraulic models cover a wide range of pipe sizes.",
+        "image": "/assets/img/p-butt-fusion-machines.webp",
+        "features": [
+          "Manual and hydraulic models",
+          "PTFE-coated heater plate with temperature control",
+          "Electric facing tool for square pipe ends",
+          "Reducer inserts for multiple pipe sizes"
+        ],
+        "specs": {
+          "Pipe size range": "[e.g. 63 mm – 630 mm]",
+          "Material": "HDPE, PP",
+          "Power supply": "[VALUE]",
+          "Heater plate power": "[VALUE]"
+        },
+        "applications": [
+          "Water pipelines",
+          "Gas distribution",
+          "Sewerage",
+          "Industrial pipelines"
+        ],
+        "children": []
+      },
+      {
+        "slug": "electro-fusion-machines",
+        "name": "Electro Fusion Machines",
+        "short": "For electrofusion couplers, tees, elbows and saddles.",
+        "description": "Electro fusion machines supply controlled power to electrofusion fittings, melting and fusing the fitting to the pipe. Ideal for repairs, tapping saddles and tight trench work.",
+        "image": "",
+        "features": [
+          "Barcode / manual parameter entry",
+          "Automatic voltage and time control",
+          "Welding data logging",
+          "Rugged site-ready body"
+        ],
+        "specs": {
+          "Fitting range": "[e.g. 20 mm – 800 mm]",
+          "Output voltage": "[VALUE]",
+          "Input supply": "[VALUE]",
+          "Weight": "[VALUE]"
+        },
+        "applications": [
+          "Gas distribution",
+          "Water service connections",
+          "Pipeline repairs"
+        ],
+        "children": []
+      }
+    ]
+  }
+]

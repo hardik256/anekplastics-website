@@ -1,0 +1,18 @@
+<form class="form" action="{{ site.formEndpoint }}" method="POST">
+  <input type="hidden" name="_subject" value="New website enquiry – {{ site.name }}">
+  <input type="hidden" name="_template" value="table">
+  <input type="hidden" name="_captcha" value="false">
+  <input type="hidden" name="_next" value="{{ site.url }}/thank-you/">
+  <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <label>Name<input type="text" name="name" required autocomplete="name"></label>
+  <label>Phone<input type="tel" name="phone" required autocomplete="tel" pattern="[0-9+ \-]{8,15}"></label>
+  <label class="full">Email<input type="email" name="email" required autocomplete="email"></label>
+  <label class="full">Product
+    <select name="product" id="product-select">
+      <option value="">Select a product (optional)</option>
+      {%- for p in catalog.leaves %}<option>{{ p.name }}</option>{% endfor %}
+    </select>
+  </label>
+  <label class="full">Requirement<textarea name="requirement" rows="4" required placeholder="Pipe size, quantity, location…"></textarea></label>
+  <button class="btn btn-accent full" type="submit">Submit Enquiry</button>
+</form>

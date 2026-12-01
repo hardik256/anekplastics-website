@@ -1,0 +1,90 @@
+---
+layout: base.njk
+description: "Anek Plastics, Mumbai – supplier of HDPE pipes, HDPE PLB ducts, HDPE DWC pipes and butt fusion & electro fusion welding machines across India. Send your requirement for a quick quote."
+eleventyComputed:
+  schema:
+    "@context": "https://schema.org"
+    "@type": "LocalBusiness"
+    name: "{{ site.name }}"
+    url: "{{ site.url }}"
+    email: "{{ site.email }}"
+    telephone: "{{ site.phone }}"
+    logo: "{{ site.url }}/assets/img/logo.png"
+    image: "{{ site.url }}/assets/img/og.png"
+    description: "{{ site.description }}"
+    address:
+      "@type": "PostalAddress"
+      streetAddress: "{{ site.address.street }}"
+      addressLocality: "{{ site.address.city }}"
+      addressRegion: "{{ site.address.region }}"
+      postalCode: "{{ site.address.postalCode }}"
+      addressCountry: "{{ site.address.country }}"
+---
+<section class="slider" aria-label="Featured products">
+  <div class="slides" id="slides">
+    {%- set slides = [
+      ["banner-hdpe-pipe", "HDPE pipes", "/products/hdpe-pipes/"],
+      ["banner-plb-duct", "HDPE PLB ducts", "/products/hdpe-plb-duct/"],
+      ["banner-dwc-pipe", "HDPE double wall corrugated (DWC) pipes", "/products/hdpe-dwc-pipe/"],
+      ["banner-butt-fusion", "Butt fusion welding machine", "/products/welding-machine/butt-fusion-machines/"],
+      ["banner-clamps", "Hydraulic butt fusion welding machine clamps", "/products/welding-machine/"]
+    ] %}
+    {%- for s in slides %}
+    <a class="slide" href="{{ s[2] }}">
+      <img src="/assets/img/{{ s[0] }}.webp" srcset="/assets/img/{{ s[0] }}-960.webp 960w, /assets/img/{{ s[0] }}.webp 1920w" sizes="100vw" alt="{{ s[1] }}" width="1920" height="862" {% if loop.first %}fetchpriority="high"{% else %}loading="lazy"{% endif %}>
+    </a>
+    {%- endfor %}
+  </div>
+  <div class="dots" id="dots">{% for s in slides %}<button type="button" aria-label="Show slide {{ loop.index }}"></button>{% endfor %}</div>
+</section>
+
+<section class="intro">
+  <div class="wrap intro-in">
+    <div>
+      <span class="eyebrow">HDPE pipes · ducts · welding machines</span>
+      <h1>HDPE pipes, PLB ducts, DWC pipes and the machines to join them</h1>
+    </div>
+    <div>
+      <p class="lead">Supplying pipeline contractors, telecom, water and drainage projects across India from Mumbai.</p>
+      <div class="actions">
+        <a class="btn btn-dark" href="/products/">View Products</a>
+        <a class="btn btn-outline" href="#enquiry">Send Enquiry</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap section">
+  <div class="section-head">
+    <h2>Our product range</h2>
+    <a class="link-accent" href="/products/">All products →</a>
+  </div>
+  <div class="cards">
+    {%- for card in catalog.tree %}
+    {% include "product-card.njk" %}
+    {%- endfor %}
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap points">
+    <div><h3>Pipes and machines, one supplier</h3><p>Buy the pipe and the equipment to joint it from a single source.</p></div>
+    <div><h3>Wide size range</h3><p>Pipes, ducts and machines for small service lines to large mains.</p></div>
+    <div><h3>Site support</h3><p>Machine demonstration, operator guidance and spares on request.</p></div>
+    <div><h3>Quick quotations</h3><p>Share your size, quantity and site location – we reply fast.</p></div>
+  </div>
+</section>
+
+<section class="wrap section split" id="enquiry">
+  <div>
+    <h2>Send us your requirement</h2>
+    <p class="lead">Tell us the product, size and quantity. Our team will get back to you by email or phone.</p>
+    <address class="contact-block">
+      <strong>{{ site.name }}</strong>
+      <span>{{ site.address.street }}, {{ site.address.city }}</span>
+      <a href="tel:{{ site.phone | replace(' ', '') }}">{{ site.phone }}</a>
+      <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+    </address>
+  </div>
+  {% include "enquiry-form.njk" %}
+</section>

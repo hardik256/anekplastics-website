@@ -1,0 +1,8 @@
+<a class="card" href="{{ card.url }}">
+  <span class="card-img">{% if card.image %}<img src="{{ card.image }}" alt="{{ card.name }}" loading="lazy" width="400" height="260">{% else %}<img src="/assets/img/placeholder.svg" alt="" loading="lazy" width="400" height="260">{% endif %}</span>
+  <span class="card-body">
+    <span class="card-title">{{ card.name }}</span>
+    <span class="card-text">{{ card.short }}</span>
+    <span class="link-accent">{{ "View range" if card.children.length else "View details" }} →</span>
+  </span>
+</a>
