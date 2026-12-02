@@ -1,6 +1,6 @@
 # anekplastics.com
 
-Static website for Anek Plastics, built with [Eleventy](https://www.11ty.dev/) and hosted free on GitHub Pages. Every push to `main` rebuilds and publishes the site automatically (see `.github/workflows/deploy.yml`).
+Static website for Anek Industrial Plastics, built with [Eleventy](https://www.11ty.dev/) and hosted free on GitHub Pages. Every push to `main` rebuilds and publishes the site automatically (see `.github/workflows/deploy.yml`).
 
 ## Common edits
 
