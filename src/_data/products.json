@@ -159,10 +159,68 @@
               {
                 "slug": "push-series",
                 "name": "Push Series",
-                "short": "Manual butt fusion machine for HDPE pipes.",
-                "description": "Push Series manual butt fusion welding machine for HDPE pipes. Contact us for full specifications and pricing.",
-                "image": "",
-                "children": []
+                "short": "Manual push-type butt fusion machines for PE, PP and PVDF pipes – P110 and P160 models.",
+                "description": "Push Series manual butt fusion welding machines (P110 and P160) for plastic pipes and fittings made of PE, PP and PVDF, on construction sites or in workshops. Welding range 40 mm to 160 mm, PTFE-coated heating plate with thermostat control.",
+                "image": "/assets/img/p-push-series.webp",
+                "children": [],
+                "features": [
+                  "Suitable for butt fusion welding of plastic pipes and fittings made of PE, PP and PVDF in construction site or workshop.",
+                  "Consists of basic frame, heating plate, and support for heating plate.",
+                  "Removable PTFE coated heating plate with inbuilt thermostat temperature control system.",
+                  "Electric facer cutter with double cutting edge blades optional.",
+                  "Made of lightweight and high strength material; simple structure and easy to operate.",
+                  "High quality pressure casting allows low weight without compromising strength and performance, while providing extra strength."
+                ],
+                "specTable": {
+                  "models": [
+                    "P110",
+                    "P160"
+                  ],
+                  "rows": [
+                    [
+                      "Welding range (mm)",
+                      "40, 50, 63, 75, 90, 110",
+                      "50, 63, 75, 90, 110, 125, 140, 160"
+                    ],
+                    [
+                      "Heating plate max. temp.",
+                      "270 °C",
+                      "270 °C"
+                    ],
+                    [
+                      "Temp. deviation in surface",
+                      "< +5 °C",
+                      "< +5 °C"
+                    ],
+                    [
+                      "Working voltage / Gen. req.",
+                      "220 V 50 Hz / 3 kVA",
+                      "220 V 50 Hz / 3 kVA"
+                    ],
+                    [
+                      "Heating plate power",
+                      "1.0 kW",
+                      "2.2 kW"
+                    ],
+                    [
+                      "Facer power",
+                      "1.0 kW",
+                      "1.0 kW"
+                    ],
+                    [
+                      "Net weight (machine & heater support)",
+                      "18 kg",
+                      "20 kg"
+                    ]
+                  ]
+                },
+                "applications": [
+                  "PE pipes & fittings",
+                  "PP pipes & fittings",
+                  "PVDF pipes & fittings",
+                  "Construction site",
+                  "Workshop"
+                ]
               },
               {
                 "slug": "roto-series",

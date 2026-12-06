@@ -35,6 +35,9 @@ Add an entry to `products.json` (top level = a menu category). To nest products 
 
 `body` (optional) is a list of paragraphs shown on the product page instead of `description`; you can use `<strong>bold</strong>` inside them. `description` is still used for Google.
 
+`specTable` (optional) shows a spec table with one column per model, in place of `specs`:
+`"specTable": {"models": ["P110", "P160"], "rows": [["Welding range", "40–110", "50–160"]]}`
+
 `zoom` (optional) is a larger photo shown when the product image is clicked; without it the normal image is enlarged.
 
 `slug` becomes the page address (`/products/hdpe-coils/`) – lowercase, hyphens, never change it once live.
