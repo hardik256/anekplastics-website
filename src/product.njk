@@ -58,12 +58,12 @@
     {%- if p.image %}
     <button type="button" class="zoom-btn" data-zoom="{{ p.zoom or p.image }}" aria-label="Enlarge photo of {{ p.name }}">
       <img src="{{ p.image }}" alt="{{ p.name }}" width="560" height="420">
-      <span class="zoom-hint" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg>Click to enlarge</span>
+      <span class="zoom-hint" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg>Click to Enlarge</span>
     </button>
     {%- for g in p.gallery %}
     <button type="button" class="zoom-btn gallery-img" data-zoom="{{ g.zoom or g.src }}" aria-label="Enlarge photo: {{ g.alt }}">
       <img src="{{ g.src }}" alt="{{ g.alt }}" loading="lazy">
-      <span class="zoom-hint" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg>Click to enlarge</span>
+      <span class="zoom-hint" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg>Click to Enlarge</span>
     </button>
     {%- endfor %}
     <dialog class="lightbox" id="lightbox" aria-label="{{ p.name }} photo">
@@ -88,8 +88,8 @@
     <ul class="ticks">{% for f in p.features %}<li>{{ f }}</li>{% endfor %}</ul>
     {%- endif %}
     <div class="actions">
-      <a class="btn btn-accent" href="/contact/?product={{ p.name | urlencode }}">Enquire about this product</a>
-      {%- if p.brochure %}<a class="btn btn-outline" href="{{ p.brochure }}">Download brochure (PDF)</a>{% endif %}
+      <a class="btn btn-accent" href="/contact/?product={{ p.name | urlencode }}">Enquire About This Product</a>
+      {%- if p.brochure %}<a class="btn btn-outline" href="{{ p.brochure }}">Download Brochure (PDF)</a>{% endif %}
     </div>
   </div>
 </section>
@@ -99,7 +99,7 @@
   <div class="wrap section split">
     {%- if p.specTable %}
     <div>
-      <h2>Technical specifications</h2>
+      <h2>Technical Specifications</h2>
       <div class="table-wrap"><table class="specs specs-multi">
         <thead><tr><th scope="col">Model</th>{% for m in p.specTable.models %}<th scope="col">{{ m }}</th>{% endfor %}</tr></thead>
         <tbody>
@@ -109,7 +109,7 @@
     </div>
     {%- elif p.specs %}
     <div>
-      <h2>Technical specifications</h2>
+      <h2>Technical Specifications</h2>
       <div class="table-wrap"><table class="specs"><tbody>
         {%- for k, v in p.specs %}<tr><th scope="row">{{ k }}</th><td>{{ v }}</td></tr>{% endfor %}
       </tbody></table></div>
@@ -127,7 +127,7 @@
 
 {%- if p.parent and p.parent.children.length > 1 %}
 <section class="wrap section">
-  <h2>Other {{ p.parent.name | lower }} products</h2>
+  <h2>Other {{ p.parent.name }} Products</h2>
   <div class="cards">
     {%- for card in p.parent.children %}{% if card.slug != p.slug %}
     {% include "product-card.njk" %}
