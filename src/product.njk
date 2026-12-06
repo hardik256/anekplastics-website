@@ -12,9 +12,15 @@
       return {
         "@context": "https://schema.org",
         "@graph": [
-          { "@type": "Product", name: p.name, description: p.description, url: site.url + p.url,
-            image: site.url + (p.image || "/assets/img/og.png"),
-            brand: { "@type": "Brand", name: site.name } },
+          // Product markup needs a price or reviews to be valid for Google, so it is only
+          // used when a product has a "price"; otherwise the page is marked as a plain page.
+          p.price
+            ? { "@type": "Product", name: p.name, description: p.description, url: site.url + p.url,
+                image: site.url + (p.image || "/assets/img/og.png"), brand: { "@type": "Brand", name: site.name },
+                offers: { "@type": "Offer", price: p.price, priceCurrency: "INR", availability: "https://schema.org/InStock", url: site.url + p.url } }
+            : { "@type": p.children.length ? "CollectionPage" : "WebPage", name: p.seoTitle || p.name, description: p.description,
+                url: site.url + p.url, primaryImageOfPage: site.url + (p.image || "/assets/img/og.png"),
+                publisher: { "@type": "Organization", name: site.name, url: site.url } },
           { "@type": "BreadcrumbList", itemListElement: crumbs.map((c, i) => ({
             "@type": "ListItem", position: i + 1, name: c.name, item: site.url + c.url })) }
         ].concat(p.faq ? [{ "@type": "FAQPage", mainEntity: p.faq.map((f) => ({
