@@ -296,15 +296,83 @@
             "name": "Hydraulic Butt Fusion Machine",
             "short": "Hydraulically operated butt fusion machines for larger HDPE pipes.",
             "description": "Hydraulically operated butt fusion machines for HDPE pipes. Choose a series below.",
-            "image": "",
+            "image": "/assets/img/p-hand-pump-series.webp",
             "children": [
               {
                 "slug": "hand-pump-series",
                 "name": "Hand Pump Series",
-                "short": "Hydraulic butt fusion machine for HDPE pipes.",
-                "description": "Hand Pump Series hydraulic butt fusion welding machine for HDPE pipes. Contact us for full specifications and pricing.",
-                "image": "",
-                "children": []
+                "short": "Hydraulic butt fusion machines with hand pump – no power needed for pressure. HP200, HP250, HP315.",
+                "description": "Hand Pump Series hydraulic butt fusion welding machines (HP200, HP250 and HP315) for plastic pipes and fittings made of PE, PP and PVDF, from 63 mm to 315 mm. The hand pump hydraulic unit works without power and has an accurate analogue pressure gauge.",
+                "image": "/assets/img/p-hand-pump-series.webp",
+                "children": [],
+                "features": [
+                  "Suitable for butt fusion welding of plastic pipes and fittings made of PE, PP and PVDF in construction site or workshop.",
+                  "Low starting pressure ensures reliable welding quality of small pipes.",
+                  "Consists of basic frame, heating plate, planing tool, support (for planing tool & heating plate) and hydraulic unit.",
+                  "High quality pressure casting allows low weight without compromising strength and performance, while providing extra strength when welding not perfectly round pipe.",
+                  "Removable PTFE coated heating plate with inbuilt digital temperature control system.",
+                  "Hand pump hydraulic unit, easy to use without power, with accurate analogue pressure read-out.",
+                  "Electric facer cutter with double cutting blades.",
+                  "Easy to read, highly accurate pressure gauge meter."
+                ],
+                "specTable": {
+                  "models": [
+                    "HP200",
+                    "HP250",
+                    "HP315"
+                  ],
+                  "rows": [
+                    [
+                      "Welding range (mm)",
+                      "63, 75, 90, 110, 125, 140, 160, 180, 200",
+                      "90, 110, 125, 140, 160, 180, 200, 225, 250",
+                      "90, 110, 125, 140, 160, 180, 200, 225, 250, 280, 315"
+                    ],
+                    [
+                      "Heating plate max. temp.",
+                      "270 °C",
+                      "270 °C",
+                      "270 °C"
+                    ],
+                    [
+                      "Temp. deviation in surface",
+                      "< ±5 °C",
+                      "< ±5 °C",
+                      "< ±5 °C"
+                    ],
+                    [
+                      "Working voltage",
+                      "220 V 50 Hz",
+                      "220 V 50 Hz",
+                      "220 V 50 Hz"
+                    ],
+                    [
+                      "Heating plate power",
+                      "1.3 kW",
+                      "1.6 kW",
+                      "2.5 kW"
+                    ],
+                    [
+                      "Facer power",
+                      "1.0 kW",
+                      "1.1 kW",
+                      "1.1 kW"
+                    ],
+                    [
+                      "Net weight (machine & heater support)",
+                      "72 kg",
+                      "94 kg",
+                      "145 kg"
+                    ]
+                  ]
+                },
+                "applications": [
+                  "PE pipes & fittings",
+                  "PP pipes & fittings",
+                  "PVDF pipes & fittings",
+                  "Construction site",
+                  "Workshop"
+                ]
               },
               {
                 "slug": "gauge-series",
