@@ -3,19 +3,25 @@
     "slug": "hdpe-pipes",
     "name": "HDPE Pipes",
     "short": "For water supply, irrigation and industrial pipelines.",
-    "description": "High-density polyethylene (HDPE) pipes for potable water supply, irrigation, industrial and process pipelines. Light, flexible, corrosion-free and joined by butt fusion or electrofusion for leak-free joints.",
+    "description": "High-density polyethylene (HDPE) pipes for potable water supply, irrigation, industrial and process pipelines, manufactured to IS 4984, IS 14333, ISO 4427 and DIN 8074/75 in PE-63, PE-80 and PE-100 grades. MJP and CIDCO approved.",
     "image": "/assets/img/p-hdpe-pipes.webp",
     "features": [
-      "Corrosion and chemical resistant",
-      "Flexible and light, easy to lay",
-      "Leak-free fusion-welded joints",
-      "Long service life"
+      "Excellent corrosion and chemical resistance – inert to most acidic and alkaline solutions",
+      "Thermal resistant – application possible between -40 °C and 100 °C",
+      "Non-toxic – can also be used in food and pharma industry",
+      "High impact and breakage resistance",
+      "UV (ultra violet) resistance",
+      "Maharashtra Jeevan Pradhikaran (MJP) and CIDCO approved"
     ],
     "specs": {
-      "Material": "PE80 / PE100",
       "Size range": "20 mm – 1600 mm",
       "Pressure class": "PN 2.5 – PN 20",
-      "Standard": "IS 4984, IS 14333"
+      "IS 4984 : 1995": "HDPE pipes 20 mm to 1000 mm OD",
+      "IS 14333 : 1996": "HDPE pipes 63 mm to 1000 mm OD",
+      "ISO 4427 : 1996": "HDPE pipes 32 mm to 1000 mm OD",
+      "DIN 8074/75": "HDPE pipes 20 mm to 630 mm OD",
+      "Raw material grades": "PE-63, PE-80 and PE-100",
+      "Approvals": "Maharashtra Jeevan Pradhikaran (MJP), CIDCO"
     },
     "applications": [
       "Water supply",

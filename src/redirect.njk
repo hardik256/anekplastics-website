@@ -1,0 +1,19 @@
+---js
+{
+  pagination: { data: "redirects", size: 1, alias: "old", addAllPagesToCollections: false },
+  permalink: (data) => "/" + data.old + "/index.html",
+  eleventyExcludeFromCollections: true
+}
+---
+{%- set target = site.url + redirects[old] -%}
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<title>Moved – {{ site.name }}</title>
+<link rel="canonical" href="{{ target }}">
+<meta http-equiv="refresh" content="0; url={{ target }}">
+<script>location.replace({{ target | json | safe }});</script>
+</head>
+<body><p>This page has moved to <a href="{{ target }}">{{ target }}</a>.</p></body>
+</html>
