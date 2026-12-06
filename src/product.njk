@@ -4,8 +4,8 @@
   pagination: { data: "catalog.all", size: 1, alias: "p" },
   permalink: (data) => data.p.url,
   eleventyComputed: {
-    title: (data) => data.p.name,
-    description: (data) => `${data.p.short} ${data.p.name} supplier in Mumbai, India – ${data.site.name}. Send your requirement for a quote.`,
+    title: (data) => data.p.seoTitle || data.p.name,
+    description: (data) => data.p.seoDescription || `${data.p.short} ${data.p.name} supplier in Mumbai, India – ${data.site.name}. Send your requirement for a quote.`,
     schema: (data) => {
       const p = data.p, site = data.site;
       const crumbs = [{ name: "Products", url: "/products/" }, ...p.breadcrumbs, { name: p.name, url: p.url }];
@@ -33,6 +33,13 @@
 <section class="wrap section">
   <h1>{{ p.name }}</h1>
   <p class="lead narrow">{{ p.description }}</p>
+  {%- if p.compatible %}
+  <div class="compat-box">
+    <h2>{{ p.compatible.title }}</h2>
+    <ul class="chips chips-brand">{% for a in p.compatible.items %}<li>{{ a }}</li>{% endfor %}</ul>
+    <p class="tm-note">Brand names are trademarks of their respective owners; listed for compatibility only.</p>
+  </div>
+  {%- endif %}
   {%- if p.children[0].children.length %}
   {%- for group in p.children %}
   <div class="group">
@@ -122,6 +129,7 @@
       {%- if p.compatible %}
       <h2 class="side-sub">{{ p.compatible.title }}</h2>
       <ul class="chips chips-brand{{ ' chips-vertical' if p.wideSpecs }}">{% for a in p.compatible.items %}<li>{{ a }}</li>{% endfor %}</ul>
+      <p class="tm-note">Brand names are trademarks of their respective owners; listed for compatibility only.</p>
       {%- endif %}
     </div>
     {%- endif %}

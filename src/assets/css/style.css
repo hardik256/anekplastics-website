@@ -197,3 +197,6 @@ body.no-scroll{overflow:hidden}
 .specs-multi th:first-child{padding-left:18px}
 .side-sub{margin-top:40px}
 .chips-brand li{font-weight:600;color:var(--navy);letter-spacing:.02em}
+.tm-note{font-size:12px;color:var(--muted);margin:12px 0 0}
+.compat-box{margin-top:32px;padding:24px;border:1px solid var(--line);border-radius:14px;background:var(--soft);max-width:760px}
+.compat-box h2{font-size:24px}

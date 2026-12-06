@@ -40,6 +40,8 @@ Add an entry to `products.json` (top level = a menu category). To nest products 
 
 `compatible` (optional) adds a list under Applications, e.g. `"compatible": {"title": "Compatible to Weld Below Brand Fittings", "items": ["KPS", "OPW"]}`
 
+`seoTitle` / `seoDescription` (optional) override the Google title and description for a page without changing its visible name.
+
 `zoom` (optional) is a larger photo shown when the product image is clicked; without it the normal image is enlarged.
 
 `slug` becomes the page address (`/products/hdpe-coils/`) – lowercase, hyphens, never change it once live.

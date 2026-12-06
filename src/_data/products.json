@@ -717,15 +717,15 @@
           {
             "slug": "petrol",
             "name": "Petrol Pipeline Application",
-            "short": "Electro fusion machines for petrol and fuel station pipelines.",
-            "description": "Electro fusion machines for petrol and fuel station pipelines. Choose a model below.",
+            "short": "Electro fusion machines for petrol and fuel station pipeline fittings – KPS, OPW, FITLYT, TASUNO, HAVLOCK.",
+            "description": "Electro fusion machines for petrol and fuel station pipelines. Our machines weld KPS, OPW, FITLYT, TASUNO and HAVLOCK electrofusion fittings. Choose a model below.",
             "image": "/assets/img/p-fustro-90.webp",
             "children": [
               {
                 "slug": "fustro-90",
                 "name": "FUSTRO 90",
                 "short": "Compact electro fusion machine for petrol pipeline fittings up to 90 mm.",
-                "description": "FUSTRO 90 is a compact single-phase electro fusion welding machine for petrol and fuel station pipeline fittings up to 90 mm. It has 8–48 V output, temperature compensation and automatic voltage control, comes in a carry case, and is classified to ISO 13950-2 Class B and ISO 12176-2.",
+                "description": "FUSTRO 90 is a compact single-phase electro fusion welding machine for petrol and fuel station pipeline fittings up to 90 mm. It has 8–48 V output, temperature compensation and automatic voltage control, comes in a carry case, and is classified to ISO 13950-2 Class B and ISO 12176-2. Welds KPS, OPW, FITLYT, TASUNO and HAVLOCK electrofusion fittings used in petrol station pipelines.",
                 "image": "/assets/img/p-fustro-90.webp",
                 "features": [
                   "Fittings up to 90 mm diameter",
@@ -770,9 +770,23 @@
                     "TASUNO",
                     "HAVLOCK"
                   ]
-                }
+                },
+                "seoTitle": "FUSTRO 90 Electrofusion Machine for KPS, OPW, FITLYT, TASUNO & HAVLOCK Petrol Pipe Fittings",
+                "seoDescription": "FUSTRO 90 electro fusion welding machine for petrol and fuel station pipeline fittings up to 90 mm. Compatible with KPS, OPW, FITLYT, TASUNO and HAVLOCK electrofusion fittings. Anek Industrial Plastics, Mumbai."
               }
-            ]
+            ],
+            "seoTitle": "Electrofusion Machines for Petrol Pipelines – KPS, OPW, FITLYT, TASUNO & HAVLOCK Fittings",
+            "seoDescription": "Electro fusion welding machines for petrol and fuel station pipelines, compatible with KPS, OPW, FITLYT, TASUNO and HAVLOCK electrofusion fittings. Anek Industrial Plastics, Mumbai.",
+            "compatible": {
+              "title": "Compatible to Weld Below Brand Fittings",
+              "items": [
+                "KPS",
+                "OPW",
+                "FITLYT",
+                "TASUNO",
+                "HAVLOCK"
+              ]
+            }
           }
         ]
       },
