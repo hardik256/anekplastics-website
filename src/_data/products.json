@@ -145,28 +145,61 @@
       {
         "slug": "butt-fusion-machines",
         "name": "Butt Fusion Machines",
-        "short": "For jointing HDPE pipes end to end.",
-        "description": "Butt fusion machines heat the two pipe ends against a heater plate and press them together to form a joint as strong as the pipe itself. Manual and hydraulic models cover a wide range of pipe sizes.",
+        "short": "Manual and hydraulic butt fusion machines for jointing HDPE pipes end to end.",
+        "description": "Butt fusion machines heat the two pipe ends against a heater plate and press them together to form a joint as strong as the pipe itself. Choose from manual and hydraulic models below.",
         "image": "/assets/img/p-butt-fusion-machines.webp",
-        "features": [
-          "Manual and hydraulic models",
-          "PTFE-coated heater plate with temperature control",
-          "Electric facing tool for square pipe ends",
-          "Reducer inserts for multiple pipe sizes"
-        ],
-        "specs": {
-          "Pipe size range": "[e.g. 63 mm – 630 mm]",
-          "Material": "HDPE, PP",
-          "Power supply": "[VALUE]",
-          "Heater plate power": "[VALUE]"
-        },
-        "applications": [
-          "Water pipelines",
-          "Gas distribution",
-          "Sewerage",
-          "Industrial pipelines"
-        ],
-        "children": []
+        "children": [
+          {
+            "slug": "manual",
+            "name": "Manual Butt Fusion Machine",
+            "short": "Manually operated butt fusion machines for HDPE pipes.",
+            "description": "Manually operated butt fusion machines for HDPE pipes. Choose a series below.",
+            "image": "/assets/img/p-butt-fusion-machines.webp",
+            "children": [
+              {
+                "slug": "push-series",
+                "name": "Push Series",
+                "short": "Manual butt fusion machine for HDPE pipes.",
+                "description": "Push Series manual butt fusion welding machine for HDPE pipes. Contact us for full specifications and pricing.",
+                "image": "",
+                "children": []
+              },
+              {
+                "slug": "roto-series",
+                "name": "ROTO Series",
+                "short": "Manual butt fusion machine for HDPE pipes.",
+                "description": "ROTO Series manual butt fusion welding machine for HDPE pipes. Contact us for full specifications and pricing.",
+                "image": "",
+                "children": []
+              }
+            ]
+          },
+          {
+            "slug": "hydraulic",
+            "name": "Hydraulic Butt Fusion Machine",
+            "short": "Hydraulically operated butt fusion machines for larger HDPE pipes.",
+            "description": "Hydraulically operated butt fusion machines for HDPE pipes. Choose a series below.",
+            "image": "",
+            "children": [
+              {
+                "slug": "hand-pump-series",
+                "name": "Hand Pump Series",
+                "short": "Hydraulic butt fusion machine for HDPE pipes.",
+                "description": "Hand Pump Series hydraulic butt fusion welding machine for HDPE pipes. Contact us for full specifications and pricing.",
+                "image": "",
+                "children": []
+              },
+              {
+                "slug": "gauge-series",
+                "name": "GAUGE Series",
+                "short": "Hydraulic butt fusion machine for HDPE pipes.",
+                "description": "GAUGE Series hydraulic butt fusion welding machine for HDPE pipes. Contact us for full specifications and pricing.",
+                "image": "",
+                "children": []
+              }
+            ]
+          }
+        ]
       },
       {
         "slug": "electro-fusion-machines",
@@ -454,6 +487,14 @@
             ]
           }
         ]
+      },
+      {
+        "slug": "welding-heater",
+        "name": "Welding Heater",
+        "short": "Heater (mirror) plates for HDPE pipe butt welding.",
+        "description": "HDPE pipe welding heater (mirror) for butt welding of plastic pipes. Contact us for sizes and specifications.",
+        "image": "",
+        "children": []
       }
     ]
   }
