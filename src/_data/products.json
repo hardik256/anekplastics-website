@@ -225,10 +225,69 @@
               {
                 "slug": "roto-series",
                 "name": "ROTO Series",
-                "short": "Manual butt fusion machine for HDPE pipes.",
-                "description": "ROTO Series manual butt fusion welding machine for HDPE pipes. Contact us for full specifications and pricing.",
-                "image": "",
-                "children": []
+                "short": "Manual butt fusion machines with self pressure locking – R160 and R200 models.",
+                "description": "ROTO Series manual butt fusion welding machines (R160 and R200) with an easy self pressure locking system, for plastic pipes and fittings made of PE, PP and PVDF on construction sites or in workshops. Welding range 50 mm to 200 mm.",
+                "image": "/assets/img/p-roto-series.webp",
+                "children": [],
+                "features": [
+                  "Easy self pressure locking system. Suitable for butt fusion welding of plastic pipes and fittings made of PE, PP and PVDF in construction site or workshop.",
+                  "Consists of basic frame, heating plate, planing tool, and support (for planing tool & heating plate).",
+                  "PTFE coated heating plate with thermostat controller.",
+                  "Electric facer cutter with double cutting edge blades.",
+                  "Low starting pressure ensures reliable welding quality of small pipes.",
+                  "Made of lightweight and high strength material; simple structure and easy to operate.",
+                  "High quality pressure casting allows low weight without compromising strength and performance, while providing extra strength when welding not perfectly round pipe."
+                ],
+                "specTable": {
+                  "models": [
+                    "R160",
+                    "R200"
+                  ],
+                  "rows": [
+                    [
+                      "Welding range (mm)",
+                      "50, 63, 75, 90, 110, 125, 140, 160",
+                      "63, 75, 90, 110, 125, 140, 160, 180, 200"
+                    ],
+                    [
+                      "Heating plate max. temp.",
+                      "270 °C",
+                      "270 °C"
+                    ],
+                    [
+                      "Temp. deviation in surface",
+                      "< +5 °C",
+                      "< +5 °C"
+                    ],
+                    [
+                      "Working voltage / Gen. req.",
+                      "220 V 50 Hz / 5 kVA",
+                      "220 V 50 Hz / 5 kVA"
+                    ],
+                    [
+                      "Heating plate power",
+                      "2.2 kW",
+                      "2.2 kW"
+                    ],
+                    [
+                      "Facer power",
+                      "1.0 kW",
+                      "1.0 kW"
+                    ],
+                    [
+                      "Net weight (machine, facer, heater & support)",
+                      "43 kg",
+                      "51 kg"
+                    ]
+                  ]
+                },
+                "applications": [
+                  "PE pipes & fittings",
+                  "PP pipes & fittings",
+                  "PVDF pipes & fittings",
+                  "Construction site",
+                  "Workshop"
+                ]
               }
             ]
           },
