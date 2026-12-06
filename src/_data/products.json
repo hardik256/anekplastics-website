@@ -760,7 +760,17 @@
                 "applications": [
                   "Petrol / fuel station pipelines"
                 ],
-                "children": []
+                "children": [],
+                "compatible": {
+                  "title": "Compatible to Weld Below Brand Fittings",
+                  "items": [
+                    "KPS",
+                    "OPW",
+                    "FITLYT",
+                    "TASUNO",
+                    "HAVLOCK"
+                  ]
+                }
               }
             ]
           }
