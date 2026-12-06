@@ -17,7 +17,8 @@
             brand: { "@type": "Brand", name: site.name } },
           { "@type": "BreadcrumbList", itemListElement: crumbs.map((c, i) => ({
             "@type": "ListItem", position: i + 1, name: c.name, item: site.url + c.url })) }
-        ]
+        ].concat(p.faq ? [{ "@type": "FAQPage", mainEntity: p.faq.map((f) => ({
+            "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }] : [])
       };
     }
   }
@@ -137,6 +138,17 @@
 </section>
 {%- endif %}
 
+{%- if p.faq %}
+<section class="wrap section faq">
+  <h2>Frequently Asked Questions</h2>
+  {%- for f in p.faq %}
+  <details{% if loop.first %} open{% endif %}>
+    <summary>{{ f.q }}</summary>
+    <p>{{ f.a }}</p>
+  </details>
+  {%- endfor %}
+</section>
+{%- endif %}
 {%- if p.parent and p.parent.children.length > 1 %}
 <section class="wrap section">
   <h2>Other {{ p.parent.name }} Products</h2>
