@@ -195,5 +195,5 @@ body.no-scroll{overflow:hidden}
 .chips-vertical{flex-direction:column;align-items:flex-start}
 .specs-multi th,.specs-multi td{padding:14px 12px}
 .specs-multi th:first-child{padding-left:18px}
-.side-sub{font-size:18px;margin:28px 0 12px}
+.side-sub{margin-top:40px}
 .chips-brand li{font-weight:600;color:var(--navy);letter-spacing:.02em}

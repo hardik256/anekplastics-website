@@ -120,7 +120,7 @@
       <h2>Applications</h2>
       <ul class="chips{{ ' chips-vertical' if p.wideSpecs }}">{% for a in p.applications %}<li>{{ a }}</li>{% endfor %}</ul>
       {%- if p.compatible %}
-      <h3 class="side-sub">{{ p.compatible.title }}</h3>
+      <h2 class="side-sub">{{ p.compatible.title }}</h2>
       <ul class="chips chips-brand{{ ' chips-vertical' if p.wideSpecs }}">{% for a in p.compatible.items %}<li>{{ a }}</li>{% endfor %}</ul>
       {%- endif %}
     </div>
