@@ -377,10 +377,103 @@
               {
                 "slug": "gauge-series",
                 "name": "GAUGE Series",
-                "short": "Hydraulic butt fusion machine for HDPE pipes.",
-                "description": "GAUGE Series hydraulic butt fusion welding machine for HDPE pipes. Contact us for full specifications and pricing.",
-                "image": "",
-                "children": []
+                "short": "Hydraulic butt fusion machines with powered hydraulic unit and pressure gauge – G200 to G630.",
+                "description": "GAUGE Series hydraulic butt fusion welding machines (G200, G250, G315, G450 and G630) for plastic pipes and fittings made of PE, PP and PVDF, from 63 mm up to 630 mm. Hydraulic unit with accurate analogue pressure read-out and quick release hose couplings.",
+                "image": "/assets/img/p-gauge-series.webp",
+                "children": [],
+                "zoom": "/assets/img/p-gauge-series-lg.webp",
+                "features": [
+                  "Suitable for butt fusion welding of plastic pipes and fittings made of PE, PP and PVDF in construction site or workshop.",
+                  "Consists of basic frame, heating plate, planing tool, support (for planing tool & heating plate) and hydraulic unit.",
+                  "Removable PTFE coated heating plate with inbuilt digital temperature control system.",
+                  "Electric facer cutter with double cutting blades.",
+                  "Low starting pressure ensures reliable welding quality of small pipes.",
+                  "High quality pressure casting (G200/250/315) and mild steel frame structure (G450/630) allow low weight without compromising strength and performance, while providing extra strength when welding not perfectly round pipe.",
+                  "Hydraulic unit with accurate analogue pressure read-out.",
+                  "Hose pipe with quick release couplings."
+                ],
+                "specTable": {
+                  "models": [
+                    "G200",
+                    "G250",
+                    "G315",
+                    "G450",
+                    "G630"
+                  ],
+                  "rows": [
+                    [
+                      "Welding range (mm)",
+                      "63–200",
+                      "90–250",
+                      "90–315",
+                      "200–450",
+                      "315–630"
+                    ],
+                    [
+                      "Heating plate max. temp.",
+                      "270 °C",
+                      "270 °C",
+                      "270 °C",
+                      "270 °C",
+                      "270 °C"
+                    ],
+                    [
+                      "Temp. deviation in surface",
+                      "< +5 °C",
+                      "< +5 °C",
+                      "< +5 °C",
+                      "< +5 °C",
+                      "< +5 °C"
+                    ],
+                    [
+                      "Working voltage / Gen. req.",
+                      "220 V / 5 kVA",
+                      "220 V / 7.5 kVA",
+                      "220 V / 7.5 kVA",
+                      "440 V / 15 kVA",
+                      "440 V / 15 kVA"
+                    ],
+                    [
+                      "Heating plate power",
+                      "2.2 kW",
+                      "2.6 kW",
+                      "2.6 kW",
+                      "6.5 kW",
+                      "7.5 kW"
+                    ],
+                    [
+                      "Facer power",
+                      "1.0 kW",
+                      "1.1 kW",
+                      "1.1 kW",
+                      "1.1 kW",
+                      "1.1 kW"
+                    ],
+                    [
+                      "Net weight – machine, facer, heater & support",
+                      "62 kg",
+                      "84 kg",
+                      "135 kg",
+                      "265 kg",
+                      "474 kg"
+                    ],
+                    [
+                      "Net weight – hydraulic unit",
+                      "33 kg",
+                      "33 kg",
+                      "33 kg",
+                      "45 kg",
+                      "45 kg"
+                    ]
+                  ]
+                },
+                "applications": [
+                  "PE pipes & fittings",
+                  "PP pipes & fittings",
+                  "PVDF pipes & fittings",
+                  "Construction site",
+                  "Workshop"
+                ]
               }
             ]
           }
