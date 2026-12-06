@@ -716,7 +716,7 @@
           },
           {
             "slug": "petrol",
-            "name": "Petrol Application",
+            "name": "Petrol Pipeline Application",
             "short": "Electro fusion machines for petrol and fuel station pipelines.",
             "description": "Electro fusion machines for petrol and fuel station pipelines. Choose a model below.",
             "image": "/assets/img/p-fustro-90.webp",
