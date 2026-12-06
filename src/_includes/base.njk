@@ -1,4 +1,4 @@
-{%- set pageTitle = (title + " | " + site.name) if title else (site.name + " – " + site.tagline) -%}
+{%- set pageTitle = fullTitle or ((title + " | " + site.name) if title else (site.name + " – " + site.tagline)) -%}
 {%- set pageDesc = description or site.description -%}
 {%- set canonical = site.url + page.url -%}
 <!doctype html>

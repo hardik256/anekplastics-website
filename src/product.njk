@@ -5,6 +5,8 @@
   permalink: (data) => data.p.url,
   eleventyComputed: {
     title: (data) => data.p.seoTitle || data.p.name,
+    // long search titles already name the product, so they skip the " | Anek Industrial Plastics" ending
+    fullTitle: (data) => data.p.seoTitle ? data.p.seoTitle + " | Anek" : null,
     description: (data) => data.p.seoDescription || `${data.p.short} ${data.p.name} supplier in Mumbai, India – ${data.site.name}. Send your requirement for a quote.`,
     schema: (data) => {
       const p = data.p, site = data.site;
