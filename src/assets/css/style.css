@@ -182,3 +182,16 @@ body.no-scroll{overflow:hidden}
 .specs-multi thead th{background:var(--navy);color:#fff;font-weight:600;width:auto}
 .specs-multi tbody th{width:auto}
 .specs-multi td{white-space:normal}
+
+/* wide spec layout: table takes the width, applications listed on the right */
+.spec-layout{display:flex;flex-wrap:wrap;gap:40px 48px;align-items:flex-start}
+.spec-layout .spec-main{flex:999 1 640px;min-width:0}
+.spec-layout .spec-side{flex:1 1 200px;max-width:260px}
+.spec-layout .specs tbody th{width:auto;white-space:nowrap}
+.spec-layout .specs tbody th.long{white-space:normal;min-width:200px;max-width:250px}
+.spec-layout .specs td{white-space:nowrap}
+.spec-layout .specs td.list{white-space:normal;min-width:190px}
+.specs-multi thead th{white-space:nowrap;min-width:0}
+.chips-vertical{flex-direction:column;align-items:flex-start}
+.specs-multi th,.specs-multi td{padding:14px 12px}
+.specs-multi th:first-child{padding-left:18px}

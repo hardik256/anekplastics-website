@@ -96,29 +96,29 @@
 
 {%- if p.specs or p.specTable or (p.applications and p.applications.length) %}
 <section class="band-light">
-  <div class="wrap section split">
+  <div class="wrap section {{ 'spec-layout' if p.wideSpecs else 'split' }}">
     {%- if p.specTable %}
-    <div>
+    <div class="spec-main">
       <h2>Technical Specifications</h2>
       <div class="table-wrap"><table class="specs specs-multi">
         <thead><tr><th scope="col">Model</th>{% for m in p.specTable.models %}<th scope="col">{{ m }}</th>{% endfor %}</tr></thead>
         <tbody>
-        {%- for row in p.specTable.rows %}<tr><th scope="row">{{ row[0] }}</th>{% for v in row.slice(1) %}<td>{{ v }}</td>{% endfor %}</tr>{% endfor %}
+        {%- for row in p.specTable.rows %}<tr><th scope="row"{% if row[0].length > 30 %} class="long"{% endif %}>{{ row[0] }}</th>{% for v in row.slice(1) %}<td{% if ", " in v %} class="list"{% endif %}>{{ v }}</td>{% endfor %}</tr>{% endfor %}
         </tbody>
       </table></div>
     </div>
     {%- elif p.specs %}
-    <div>
+    <div class="spec-main">
       <h2>Technical Specifications</h2>
       <div class="table-wrap"><table class="specs"><tbody>
-        {%- for k, v in p.specs %}<tr><th scope="row">{{ k }}</th><td>{{ v }}</td></tr>{% endfor %}
+        {%- for k, v in p.specs %}<tr><th scope="row"{% if k.length > 30 %} class="long"{% endif %}>{{ k }}</th><td>{{ v }}</td></tr>{% endfor %}
       </tbody></table></div>
     </div>
     {%- endif %}
     {%- if p.applications and p.applications.length %}
-    <div>
+    <div class="spec-side">
       <h2>Applications</h2>
-      <ul class="chips">{% for a in p.applications %}<li>{{ a }}</li>{% endfor %}</ul>
+      <ul class="chips{{ ' chips-vertical' if p.wideSpecs }}">{% for a in p.applications %}<li>{{ a }}</li>{% endfor %}</ul>
     </div>
     {%- endif %}
   </div>
