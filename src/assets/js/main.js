@@ -99,3 +99,17 @@
   box.addEventListener("close", function () { document.body.classList.remove("no-scroll"); if (last) last.focus(); });
   box.addEventListener("click", function () { box.close(); });
 })();
+
+// Demo videos: load the YouTube player only when clicked (keeps pages fast)
+(function () {
+  document.querySelectorAll("[data-yt]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var f = document.createElement("iframe");
+      f.src = "https://www.youtube-nocookie.com/embed/" + btn.getAttribute("data-yt") + "?autoplay=1&rel=0";
+      f.title = btn.querySelector("img").alt;
+      f.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+      f.allowFullscreen = true;
+      btn.replaceWith(f);
+    });
+  });
+})();

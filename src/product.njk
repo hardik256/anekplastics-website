@@ -163,6 +163,22 @@
 </section>
 {%- endif %}
 {%- endif %}
+{%- if p.videos %}
+<section class="wrap section">
+  <h2>{{ "Demo Videos" if p.videos.length > 1 else "Demo Video" }}</h2>
+  <div class="videos">
+    {%- for v in p.videos %}
+    <div class="video">
+      <button type="button" class="video-play" data-yt="{{ v.id }}" aria-label="Play video: {{ v.title }}">
+        <img src="https://i.ytimg.com/vi/{{ v.id }}/hqdefault.jpg" alt="{{ v.title }}" loading="lazy" width="480" height="360">
+        <span class="play-icon" aria-hidden="true"><svg width="68" height="48" viewBox="0 0 68 48"><path d="M66.5 7.7A8.5 8.5 0 0 0 60.5 1.7C55.2.3 34 .3 34 .3s-21.2 0-26.5 1.4a8.5 8.5 0 0 0-6 6C.1 13 .1 24 .1 24s0 11 1.4 16.3a8.5 8.5 0 0 0 6 6C12.8 47.7 34 47.7 34 47.7s21.2 0 26.5-1.4a8.5 8.5 0 0 0 6-6C67.9 35 67.9 24 67.9 24s0-11-1.4-16.3z" fill="#f00"/><path d="M45 24 27 14v20z" fill="#fff"/></svg></span>
+      </button>
+      <p class="video-title"><a href="https://www.youtube.com/watch?v={{ v.id }}" target="_blank" rel="noopener">{{ v.title }}</a></p>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+{%- endif %}
 {%- if p.sizeChart %}
 <section class="wrap section">
   <h2>{{ p.sizeChart.title }}</h2>

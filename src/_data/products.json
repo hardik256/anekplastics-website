@@ -585,7 +585,17 @@
                     "a": "It has an easy self pressure locking system, an electric facer with double cutting edge blades and low starting pressure for small pipes."
                   }
                 ],
-                "brand": "Kushal"
+                "brand": "Kushal",
+                "videos": [
+                  {
+                    "id": "E9goUyFdY38",
+                    "title": "Kushal ROTO Series – Demo Video 1"
+                  },
+                  {
+                    "id": "Dd-PVG6fhOo",
+                    "title": "Kushal ROTO Series – Demo Video 2"
+                  }
+                ]
               }
             ],
             "seoTitle": "Kushal Manual Butt Fusion Machine for HDPE Pipe – Push & ROTO Series, 40 mm to 200 mm",
@@ -696,7 +706,13 @@
                     "a": "No. The hand pump hydraulic unit works without power and has an accurate analogue pressure read-out. The heater and facer run on 220 V 50 Hz."
                   }
                 ],
-                "brand": "Kushal"
+                "brand": "Kushal",
+                "videos": [
+                  {
+                    "id": "GxPkhGyShvo",
+                    "title": "Kushal Hand Pump Series – Demo Video"
+                  }
+                ]
               },
               {
                 "slug": "gauge-series",
@@ -823,7 +839,13 @@
                     "a": "220 V for G200 (5 kVA) and G250/G315 (7.5 kVA); 440 V with 15 kVA for G450 and G630."
                   }
                 ],
-                "brand": "Kushal"
+                "brand": "Kushal",
+                "videos": [
+                  {
+                    "id": "ATkkJ0V8GMU",
+                    "title": "Kushal GAUGE Series – Demo Video"
+                  }
+                ]
               }
             ],
             "seoTitle": "Kushal Hydraulic Butt Fusion Machine for HDPE Pipe – Hand Pump & GAUGE Series, up to 630 mm",
@@ -976,7 +998,13 @@
                     "a": "Electrofusion fittings up to 315 mm diameter."
                   }
                 ],
-                "brand": "Kushal"
+                "brand": "Kushal",
+                "videos": [
+                  {
+                    "id": "uv7lsMaWlBc",
+                    "title": "Kushal EF 315 – Demo Video"
+                  }
+                ]
               },
               {
                 "slug": "ef-630",
