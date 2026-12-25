@@ -212,3 +212,4 @@ body.no-scroll{overflow:hidden}
 .chart-note{margin-top:14px;color:#3D4C5C;max-width:760px}
 .cat-body a{color:var(--accent);font-weight:600}
 .size-chart:has(th:nth-child(5)){max-width:none}
+.img-caption{margin:10px 0 0;font-size:14px;color:var(--muted);text-align:center}

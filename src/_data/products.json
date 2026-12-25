@@ -4,7 +4,7 @@
     "name": "HDPE Pipes",
     "short": "For water supply, irrigation and industrial pipelines.",
     "description": "High-density polyethylene (HDPE) pipes for potable water supply, irrigation, industrial and process pipelines, manufactured to IS 4984, IS 14333, ISO 4427 and DIN 8074/75 in PE-63, PE-80 and PE-100 grades. MJP and CIDCO approved.",
-    "image": "/assets/img/p-hdpe-pipes.webp",
+    "image": "/assets/img/hdpe-pipe-manufacturer-supplier-dealer-in-mumbai.webp",
     "features": [
       "Excellent corrosion and chemical resistance – inert to most acidic and alkaline solutions",
       "Thermal resistant – application possible between -40 °C and 100 °C",
@@ -71,7 +71,7 @@
     "name": "HDPE PLB Duct",
     "short": "Permanently lubricated duct for optical fibre and telecom cables.",
     "description": "HDPE Permanently Lubricated (PLB) ducts with a silicone inner layer that lowers friction, so optical fibre and telecom cables can be blown or pulled over long lengths.",
-    "image": "/assets/img/p-hdpe-plb-duct.webp",
+    "image": "/assets/img/hdpe-plb-duct-supplier-in-mumbai.webp",
     "features": [
       "Silicone-lubricated inner layer",
       "Long cable blowing lengths",
@@ -108,7 +108,7 @@
     "name": "HDPE DWC Pipe",
     "short": "Double wall corrugated pipes for drainage, sewerage and electrical conduit.",
     "description": "HDPE Double Wall Corrugated (DWC) pipes with a smooth inner wall and a corrugated outer wall, giving high strength at low weight. Available for drainage & sewerage and for electrical conduit applications.",
-    "image": "/assets/img/p-hdpe-dwc-pipe.webp",
+    "image": "/assets/img/hdpe-dwc-electrical-conduit-pipe.webp",
     "children": [
       {
         "slug": "drainage-sewerage-pipes",
@@ -119,7 +119,7 @@
           "DWC Piping Systems for Non Pressure, Drainage and Sewerage are excellent solutions for drainage applications. These plastic drainage pipes are made from HDPE (polyethylene), which makes them suitable for high chemical resistance, abrasion resistance and flexibility.",
           "These pipes are manufactured as per <strong>IS 16098-Part 2</strong> with a smooth internal surface (which reduces friction, allows efficient flow of liquids and prevents blockages) and a corrugated external surface (which provides superior strength and load-bearing capacity)."
         ],
-        "image": "/assets/img/p-dwc-drainage.webp",
+        "image": "/assets/img/hdpe-dwc-drainage-sewerage-pipe.webp",
         "features": [
           "Smooth inner surface – efficient flow, prevents blockages",
           "Corrugated outer wall – superior strength and load-bearing",
@@ -144,8 +144,8 @@
         "children": [],
         "gallery": [
           {
-            "src": "/assets/img/p-dwc-drainage-2.webp",
-            "zoom": "/assets/img/p-dwc-drainage-2-lg.webp",
+            "src": "/assets/img/hdpe-dwc-drainage-pipe-with-socketed-end.webp",
+            "zoom": "/assets/img/hdpe-dwc-drainage-pipe-with-socketed-end-large.webp",
             "alt": "HDPE DWC drainage pipe with socketed end"
           }
         ],
@@ -249,7 +249,7 @@
         "name": "Electrical Conduit Pipes (IS 16205: Part 24)",
         "short": "HDPE DWC conduit pipes for electric and telecom cable protection, as per IS 16205: Part 24.",
         "description": "HDPE double wall corrugated conduit pipes for electric, telecommunication and other cable protection, as per IS 16205: Part 24. Sizes 40 mm to 315 mm OD; anti-rodent, UV protected and non-flame propagating.",
-        "image": "/assets/img/p-hdpe-dwc-pipe.webp",
+        "image": "/assets/img/hdpe-dwc-electrical-conduit-pipe.webp",
         "children": [],
         "body": [
           "HDPE Double Wall Corrugated conduit pipes are ideal for electric, telecommunication and other cable protection. These are manufactured as per <strong>IS 16205: Part 24</strong>.",
@@ -392,28 +392,28 @@
     "name": "Welding Machine",
     "short": "Butt fusion and electro fusion machines for jointing HDPE pipes.",
     "description": "Welding machines for jointing HDPE and PP pipes and fittings on site and in workshops, with tools and spares support. Butt fusion and electro fusion machines are Kushal brand, made in India – Anek Industrial Plastics is a sister concern of Kushal.",
-    "image": "/assets/img/p-welding-machine.webp",
+    "image": "/assets/img/kushal-hdpe-pipe-welding-machines-in-mumbai.webp",
     "children": [
       {
         "slug": "butt-fusion-machines",
         "name": "Butt Fusion Machines",
         "short": "Kushal manual and hydraulic butt fusion machines for jointing HDPE pipes end to end.",
         "description": "Kushal butt fusion machines heat the two pipe ends against a heater plate and press them together to form a joint as strong as the pipe itself. Choose from manual and hydraulic models below.",
-        "image": "/assets/img/p-butt-fusion-machines.webp",
+        "image": "/assets/img/kushal-manual-butt-fusion-machine-for-hdpe-pipe.webp",
         "children": [
           {
             "slug": "manual",
             "name": "Manual Butt Fusion Machine",
             "short": "Kushal manually operated butt fusion machines for HDPE pipes.",
             "description": "Kushal manually operated butt fusion machines for HDPE pipes. Choose a series below.",
-            "image": "/assets/img/p-butt-fusion-machines.webp",
+            "image": "/assets/img/kushal-manual-butt-fusion-machine-for-hdpe-pipe.webp",
             "children": [
               {
                 "slug": "push-series",
                 "name": "Push Series",
                 "short": "Kushal manual push-type butt fusion machines for PE, PP and PVDF pipes – P110 and P160 models.",
                 "description": "Kushal Push Series manual butt fusion welding machines (P110 and P160) for plastic pipes and fittings made of PE, PP and PVDF, on construction sites or in workshops. Welding range 40 mm to 160 mm, PTFE-coated heating plate with thermostat control.",
-                "image": "/assets/img/p-push-series.webp",
+                "image": "/assets/img/kushal-push-series-manual-butt-fusion-machine-p110-p160.webp",
                 "children": [],
                 "features": [
                   "Kushal make – Made in India.",
@@ -502,7 +502,7 @@
                 "name": "ROTO Series",
                 "short": "Kushal manual butt fusion machines with self pressure locking – R160 and R200 models.",
                 "description": "Kushal ROTO Series manual butt fusion welding machines (R160 and R200) with an easy self pressure locking system, for plastic pipes and fittings made of PE, PP and PVDF on construction sites or in workshops. Welding range 50 mm to 200 mm.",
-                "image": "/assets/img/p-roto-series.webp",
+                "image": "/assets/img/kushal-roto-series-manual-butt-fusion-machine-r160-r200.webp",
                 "children": [],
                 "features": [
                   "Kushal make – Made in India.",
@@ -596,14 +596,14 @@
             "name": "Hydraulic Butt Fusion Machine",
             "short": "Kushal hydraulically operated butt fusion machines for larger HDPE pipes.",
             "description": "Kushal hydraulically operated butt fusion machines for HDPE pipes. Choose a series below.",
-            "image": "/assets/img/p-hand-pump-series.webp",
+            "image": "/assets/img/kushal-hand-pump-hydraulic-butt-fusion-machine-hp200-hp250-hp315.webp",
             "children": [
               {
                 "slug": "hand-pump-series",
                 "name": "Hand Pump Series",
                 "short": "Kushal hydraulic butt fusion machines with hand pump – no power needed for pressure. HP200, HP250, HP315.",
                 "description": "Kushal Hand Pump Series hydraulic butt fusion welding machines (HP200, HP250 and HP315) for plastic pipes and fittings made of PE, PP and PVDF, from 63 mm to 315 mm. The hand pump hydraulic unit works without power and has an accurate analogue pressure gauge.",
-                "image": "/assets/img/p-hand-pump-series.webp",
+                "image": "/assets/img/kushal-hand-pump-hydraulic-butt-fusion-machine-hp200-hp250-hp315.webp",
                 "children": [],
                 "features": [
                   "Kushal make – Made in India.",
@@ -703,9 +703,9 @@
                 "name": "GAUGE Series",
                 "short": "Kushal hydraulic butt fusion machines with powered hydraulic unit and pressure gauge – G200 to G630.",
                 "description": "Kushal GAUGE Series hydraulic butt fusion welding machines (G200, G250, G315, G450 and G630) for plastic pipes and fittings made of PE, PP and PVDF, from 63 mm up to 630 mm. Hydraulic unit with accurate analogue pressure read-out and quick release hose couplings.",
-                "image": "/assets/img/p-gauge-series.webp",
+                "image": "/assets/img/kushal-gauge-series-hydraulic-butt-fusion-machine-g200-to-g630.webp",
                 "children": [],
-                "zoom": "/assets/img/p-gauge-series-lg.webp",
+                "zoom": "/assets/img/kushal-gauge-series-hydraulic-butt-fusion-machine-g200-to-g630-large.webp",
                 "features": [
                   "Kushal make – Made in India.",
                   "Suitable for butt fusion welding of plastic pipes and fittings made of PE, PP and PVDF in construction site or workshop.",
@@ -848,21 +848,21 @@
         "name": "Electro Fusion Machines",
         "short": "Kushal electro fusion machines for water, gas and petrol pipelines – ECO 315, EF 315, EF 630, EF 160, FUSTRO 160, FUSTRO 90.",
         "description": "Kushal electro fusion welding machines (electrofusion / electric fusion machines) for HDPE and MDPE pipe fittings in water, gas and petrol pipelines – from compact 90 mm units to 630 mm machines. Choose by application below.",
-        "image": "/assets/img/p-eco-315.webp",
+        "image": "/assets/img/kushal-eco-315-electro-fusion-welding-machine.webp",
         "children": [
           {
             "slug": "water",
             "name": "Water Pipeline Application (HDPE Pipe Fittings)",
             "short": "Kushal electro fusion machines for HDPE pipe fittings in water pipelines.",
             "description": "Kushal electro fusion machines for HDPE pipe fittings in water pipelines. Choose a model below.",
-            "image": "/assets/img/p-eco-315.webp",
+            "image": "/assets/img/kushal-eco-315-electro-fusion-welding-machine.webp",
             "children": [
               {
                 "slug": "eco-315",
                 "name": "ECO 315",
                 "short": "Kushal compact electro fusion machine for water pipelines up to 315 mm.",
                 "description": "Kushal ECO 315 is a compact, single-phase electro fusion welding machine for jointing HDPE pipes and electrofusion fittings up to 315 mm in water supply pipelines. It offers auto and manual fusion with automatic voltage control, and weighs just 14 kg.",
-                "image": "/assets/img/p-eco-315.webp",
+                "image": "/assets/img/kushal-eco-315-electro-fusion-welding-machine.webp",
                 "children": [],
                 "features": [
                   "Kushal make – Made in India",
@@ -923,7 +923,7 @@
                 "name": "EF 315",
                 "short": "Kushal universal 8–48 V electro fusion machine for water pipelines up to 315 mm.",
                 "description": "Kushal EF 315 is a single-phase electro fusion welding machine with 8–48 V variable output, so it works with electrofusion fittings of different makes up to 315 mm. Temperature compensation and automatic voltage control give consistent joints; it is classified to ISO 13950-2 Class B and ISO 12176-2.",
-                "image": "/assets/img/p-ef-315.webp",
+                "image": "/assets/img/kushal-ef-315-electro-fusion-welding-machine.webp",
                 "children": [],
                 "features": [
                   "Kushal make – Made in India",
@@ -983,7 +983,7 @@
                 "name": "EF 630",
                 "short": "Kushal high-power electro fusion machine for water pipelines up to 630 mm.",
                 "description": "Kushal EF 630 is a single-phase electro fusion welding machine for large-diameter water pipelines, welding electrofusion fittings up to 630 mm. With 4500 VA power, 8–48 V / 8–80 V output and temperature compensation, it is classified to ISO 13950-2 Class B and ISO 12176-2.",
-                "image": "/assets/img/p-ef-630.webp",
+                "image": "/assets/img/kushal-ef-630-electro-fusion-welding-machine.webp",
                 "children": [],
                 "features": [
                   "Kushal make – Made in India",
@@ -1020,7 +1020,7 @@
                 "applications": [
                   "Water supply"
                 ],
-                "zoom": "/assets/img/p-ef-630-lg.webp",
+                "zoom": "/assets/img/kushal-ef-630-electro-fusion-welding-machine-large.webp",
                 "seoTitle": "Kushal EF 630 Electro Fusion Welding Machine – HDPE Fittings up to 630 mm, 4500 VA",
                 "seoDescription": "Kushal EF 630 electro fusion welding machine for large-diameter HDPE fittings up to 630 mm. 4500 VA, 8–48 V / 8–80 V output, temperature compensation, ISO 13950-2 Class B. Get a quote.",
                 "faq": [
@@ -1048,14 +1048,14 @@
             "name": "Gas Pipeline Application (HDPE / MDPE Pipe Fittings)",
             "short": "Kushal electro fusion machines for HDPE / MDPE pipe fittings in gas pipelines.",
             "description": "Kushal electro fusion machines for HDPE / MDPE pipe fittings in gas pipelines. Choose a model below.",
-            "image": "/assets/img/p-ef-160.webp",
+            "image": "/assets/img/kushal-ef-160-electro-fusion-welding-machine.webp",
             "children": [
               {
                 "slug": "ef-160",
                 "name": "EF 160",
                 "short": "Kushal portable electro fusion machine for HDPE / MDPE gas pipe fittings up to 160 mm.",
                 "description": "Kushal EF 160 is a compact single-phase electro fusion welding machine for HDPE / MDPE gas pipe fittings up to 160 mm. It has 8–48 V output, temperature compensation and automatic voltage control, comes in a carry case, and is classified to ISO 13950-2 Class B and ISO 12176-2.",
-                "image": "/assets/img/p-ef-160.webp",
+                "image": "/assets/img/kushal-ef-160-electro-fusion-welding-machine.webp",
                 "children": [],
                 "features": [
                   "Kushal make – Made in India",
@@ -1092,7 +1092,7 @@
                 "applications": [
                   "Gas distribution"
                 ],
-                "zoom": "/assets/img/p-ef-160-lg.webp",
+                "zoom": "/assets/img/kushal-ef-160-electro-fusion-welding-machine-large.webp",
                 "seoTitle": "Kushal EF 160 Electro Fusion Welding Machine for Gas Pipe Fittings – HDPE / MDPE up to 160 mm",
                 "seoDescription": "Kushal EF 160 electro fusion welding machine for HDPE / MDPE gas pipe fittings up to 160 mm. 8–48 V, 1600 VA, carry case, ISO 13950-2 Class B. Get a quote.",
                 "faq": [
@@ -1116,7 +1116,7 @@
                 "name": "FUSTRO 160",
                 "short": "Kushal advanced electro fusion machine with data log and Android GPS app, for gas fittings up to 160 mm.",
                 "description": "Kushal FUSTRO 160 is an advanced single-phase electro fusion welding machine for HDPE / MDPE gas pipe fittings up to 160 mm. It adds resistance check, IP rating, data logging and an Android app with GPS and data log to the EF 160 feature set, and is classified to ISO 13950-2 Class B and ISO 12176-2.",
-                "image": "/assets/img/p-fustro-160.webp",
+                "image": "/assets/img/kushal-fustro-160-electrofusion-machine.webp",
                 "children": [],
                 "features": [
                   "Kushal make – Made in India",
@@ -1154,7 +1154,7 @@
                 "applications": [
                   "Gas distribution"
                 ],
-                "zoom": "/assets/img/p-fustro-160-lg.webp",
+                "zoom": "/assets/img/kushal-fustro-160-electrofusion-machine-large.webp",
                 "seoTitle": "Kushal FUSTRO 160 Electrofusion Machine with Android App, GPS & Data Log – Gas Fittings up to 160 mm",
                 "seoDescription": "Kushal FUSTRO 160 electro fusion welding machine for HDPE / MDPE gas pipe fittings up to 160 mm, with data log, Android GPS app, resistance check and IP rating. Get a quote.",
                 "faq": [
@@ -1182,14 +1182,14 @@
             "name": "Petrol Pipeline Application",
             "short": "Kushal electro fusion machines for petrol and fuel station pipeline fittings – KPS, OPW, FITLYT, TASUNO, HAVLOCK.",
             "description": "Kushal electro fusion machines for petrol and fuel station pipelines. Our machines weld KPS, OPW, FITLYT, TASUNO and HAVLOCK electrofusion fittings. Choose a model below.",
-            "image": "/assets/img/p-fustro-90.webp",
+            "image": "/assets/img/kushal-fustro-90-electrofusion-machine.webp",
             "children": [
               {
                 "slug": "fustro-90",
                 "name": "FUSTRO 90",
                 "short": "Kushal compact electro fusion machine for petrol pipeline fittings up to 90 mm.",
                 "description": "Kushal FUSTRO 90 is a compact single-phase electro fusion welding machine for petrol and fuel station pipeline fittings up to 90 mm. It has 8–48 V output, temperature compensation and automatic voltage control, comes in a carry case, and is classified to ISO 13950-2 Class B and ISO 12176-2. Welds KPS, OPW, FITLYT, TASUNO and HAVLOCK electrofusion fittings used in petrol station pipelines.",
-                "image": "/assets/img/p-fustro-90.webp",
+                "image": "/assets/img/kushal-fustro-90-electrofusion-machine.webp",
                 "features": [
                   "Kushal make – Made in India",
                   "Fittings up to 90 mm diameter",
