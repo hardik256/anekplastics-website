@@ -97,7 +97,7 @@
     {%- endif %}
   </div>
   <div class="product-info">
-    {%- if p.parent %}<span class="eyebrow">{{ p.parent.name }}</span>{% endif %}
+    {%- if p.parent %}<span class="eyebrow">{% if p.brand %}{{ p.brand }} · {% endif %}{{ p.parent.name }}</span>{% endif %}
     <h1>{{ p.name }}</h1>
     {%- if p.body %}
     {%- for para in p.body %}<p class="{{ 'lead' if loop.first }}">{{ para | safe }}</p>{% endfor %}

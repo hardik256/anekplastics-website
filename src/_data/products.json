@@ -391,7 +391,7 @@
     "slug": "welding-machine",
     "name": "Welding Machine",
     "short": "Butt fusion and electro fusion machines for jointing HDPE pipes.",
-    "description": "Welding machines for jointing HDPE and PP pipes and fittings on site and in workshops, with tools and spares support.",
+    "description": "Welding machines for jointing HDPE and PP pipes and fittings on site and in workshops, with tools and spares support. Electro fusion machines are Kushal brand, made in India.",
     "image": "/assets/img/p-welding-machine.webp",
     "children": [
       {
@@ -788,25 +788,26 @@
       {
         "slug": "electro-fusion-machines",
         "name": "Electro Fusion Machines",
-        "short": "For electrofusion couplers, tees, elbows and saddles.",
-        "description": "Electro fusion welding machines (electrofusion / electric fusion machines) for HDPE and MDPE pipe fittings in water, gas and petrol pipelines – from compact 90 mm units to 630 mm machines. Choose by application below.",
+        "short": "Kushal electro fusion machines for water, gas and petrol pipelines – ECO 315, EF 315, EF 630, EF 160, FUSTRO 160, FUSTRO 90.",
+        "description": "Kushal electro fusion welding machines (electrofusion / electric fusion machines) for HDPE and MDPE pipe fittings in water, gas and petrol pipelines – from compact 90 mm units to 630 mm machines. Choose by application below.",
         "image": "/assets/img/p-eco-315.webp",
         "children": [
           {
             "slug": "water",
             "name": "Water Pipeline Application (HDPE Pipe Fittings)",
-            "short": "Electro fusion machines for HDPE pipe fittings in water pipelines.",
-            "description": "Electro fusion machines for HDPE pipe fittings in water pipelines. Choose a model below.",
+            "short": "Kushal electro fusion machines for HDPE pipe fittings in water pipelines.",
+            "description": "Kushal electro fusion machines for HDPE pipe fittings in water pipelines. Choose a model below.",
             "image": "/assets/img/p-eco-315.webp",
             "children": [
               {
                 "slug": "eco-315",
                 "name": "ECO 315",
-                "short": "Compact electro fusion machine for water pipelines up to 315 mm.",
-                "description": "ECO 315 is a compact, single-phase electro fusion welding machine for jointing HDPE pipes and electrofusion fittings up to 315 mm in water supply pipelines. It offers auto and manual fusion with automatic voltage control, and weighs just 14 kg.",
+                "short": "Kushal compact electro fusion machine for water pipelines up to 315 mm.",
+                "description": "Kushal ECO 315 is a compact, single-phase electro fusion welding machine for jointing HDPE pipes and electrofusion fittings up to 315 mm in water supply pipelines. It offers auto and manual fusion with automatic voltage control, and weighs just 14 kg.",
                 "image": "/assets/img/p-eco-315.webp",
                 "children": [],
                 "features": [
+                  "Kushal make – Made in India",
                   "Fittings up to 315 mm diameter",
                   "Auto and manual fusion modes",
                   "Automatic voltage control",
@@ -815,6 +816,7 @@
                   "Light and portable – 14 kg"
                 ],
                 "specs": {
+                  "Brand / Make": "Kushal (Made in India)",
                   "Input voltage": "Single phase 230 V AC",
                   "Frequency": "50/60 Hz",
                   "Generator required": "5 kVA with AVR control",
@@ -840,9 +842,13 @@
                   "Irrigation",
                   "Service connections"
                 ],
-                "seoTitle": "ECO 315 Electro Fusion Welding Machine – HDPE Fittings up to 315 mm, 2200 VA",
-                "seoDescription": "ECO 315 electro fusion welding machine for HDPE pipe fittings up to 315 mm in water pipelines. Single phase 230 V, 2200 VA, 14 kg, auto and manual fusion. Get a quote.",
+                "seoTitle": "Kushal ECO 315 Electro Fusion Welding Machine – HDPE Fittings up to 315 mm, 2200 VA",
+                "seoDescription": "Kushal ECO 315 electro fusion welding machine for HDPE pipe fittings up to 315 mm in water pipelines. Single phase 230 V, 2200 VA, 14 kg, auto and manual fusion. Get a quote.",
                 "faq": [
+                  {
+                    "q": "Which brand is the ECO 315 electro fusion machine?",
+                    "a": "The ECO 315 is a Kushal brand electro fusion machine, made in India. Anek Industrial Plastics supplies Kushal machines from Mumbai."
+                  },
                   {
                     "q": "What size of fittings can the ECO 315 weld?",
                     "a": "Electrofusion fittings up to 315 mm diameter."
@@ -851,16 +857,18 @@
                     "q": "What power supply does the ECO 315 need?",
                     "a": "Single phase 230 V AC, 50/60 Hz; a 5 kVA generator with AVR control on site."
                   }
-                ]
+                ],
+                "brand": "Kushal"
               },
               {
                 "slug": "ef-315",
                 "name": "EF 315",
-                "short": "Universal 8–48 V electro fusion machine for water pipelines up to 315 mm.",
-                "description": "EF 315 is a single-phase electro fusion welding machine with 8–48 V variable output, so it works with electrofusion fittings of different makes up to 315 mm. Temperature compensation and automatic voltage control give consistent joints; it is classified to ISO 13950-2 Class B and ISO 12176-2.",
+                "short": "Kushal universal 8–48 V electro fusion machine for water pipelines up to 315 mm.",
+                "description": "Kushal EF 315 is a single-phase electro fusion welding machine with 8–48 V variable output, so it works with electrofusion fittings of different makes up to 315 mm. Temperature compensation and automatic voltage control give consistent joints; it is classified to ISO 13950-2 Class B and ISO 12176-2.",
                 "image": "/assets/img/p-ef-315.webp",
                 "children": [],
                 "features": [
+                  "Kushal make – Made in India",
                   "Fittings up to 315 mm diameter",
                   "8–48 V variable output for different fitting makes",
                   "Temperature compensation",
@@ -869,6 +877,7 @@
                   "ISO 13950-2 Class B / ISO 12176-2"
                 ],
                 "specs": {
+                  "Brand / Make": "Kushal (Made in India)",
                   "Input voltage": "Single phase 230 V AC",
                   "Frequency": "50/60 Hz",
                   "Generator required": "5 kVA with AVR control",
@@ -893,9 +902,13 @@
                 "applications": [
                   "Water supply"
                 ],
-                "seoTitle": "EF 315 Electro Fusion Welding Machine – 8–48 V, HDPE Fittings up to 315 mm, ISO 13950-2",
-                "seoDescription": "EF 315 electro fusion welding machine with 8–48 V output for HDPE fittings of different makes up to 315 mm. Temperature compensation, ISO 13950-2 Class B. Get a quote.",
+                "seoTitle": "Kushal EF 315 Electro Fusion Welding Machine – 8–48 V, HDPE Fittings up to 315 mm, ISO 13950-2",
+                "seoDescription": "Kushal EF 315 electro fusion welding machine with 8–48 V output for HDPE fittings of different makes up to 315 mm. Temperature compensation, ISO 13950-2 Class B. Get a quote.",
                 "faq": [
+                  {
+                    "q": "Which brand is the EF 315 electro fusion machine?",
+                    "a": "The EF 315 is a Kushal brand electro fusion machine, made in India. Anek Industrial Plastics supplies Kushal machines from Mumbai."
+                  },
                   {
                     "q": "What is the difference between EF 315 and ECO 315?",
                     "a": "EF 315 has 8–48 V variable output for fittings of different makes, temperature compensation and optional data log; ECO 315 has a fixed 40 V output."
@@ -904,16 +917,18 @@
                     "q": "What size of fittings can the EF 315 weld?",
                     "a": "Electrofusion fittings up to 315 mm diameter."
                   }
-                ]
+                ],
+                "brand": "Kushal"
               },
               {
                 "slug": "ef-630",
                 "name": "EF 630",
-                "short": "High-power electro fusion machine for water pipelines up to 630 mm.",
-                "description": "EF 630 is a single-phase electro fusion welding machine for large-diameter water pipelines, welding electrofusion fittings up to 630 mm. With 4500 VA power, 8–48 V / 8–80 V output and temperature compensation, it is classified to ISO 13950-2 Class B and ISO 12176-2.",
+                "short": "Kushal high-power electro fusion machine for water pipelines up to 630 mm.",
+                "description": "Kushal EF 630 is a single-phase electro fusion welding machine for large-diameter water pipelines, welding electrofusion fittings up to 630 mm. With 4500 VA power, 8–48 V / 8–80 V output and temperature compensation, it is classified to ISO 13950-2 Class B and ISO 12176-2.",
                 "image": "/assets/img/p-ef-630.webp",
                 "children": [],
                 "features": [
+                  "Kushal make – Made in India",
                   "Fittings up to 630 mm diameter",
                   "8–48 V / 8–80 V output for different fitting makes",
                   "4500 VA power, 100 A output",
@@ -922,6 +937,7 @@
                   "ISO 13950-2 Class B / ISO 12176-2"
                 ],
                 "specs": {
+                  "Brand / Make": "Kushal (Made in India)",
                   "Input voltage": "Single phase 230 V AC",
                   "Frequency": "50/60 Hz",
                   "Generator required": "5 kVA with AVR control",
@@ -947,9 +963,13 @@
                   "Water supply"
                 ],
                 "zoom": "/assets/img/p-ef-630-lg.webp",
-                "seoTitle": "EF 630 Electro Fusion Welding Machine – HDPE Fittings up to 630 mm, 4500 VA",
-                "seoDescription": "EF 630 electro fusion welding machine for large-diameter HDPE fittings up to 630 mm. 4500 VA, 8–48 V / 8–80 V output, temperature compensation, ISO 13950-2 Class B. Get a quote.",
+                "seoTitle": "Kushal EF 630 Electro Fusion Welding Machine – HDPE Fittings up to 630 mm, 4500 VA",
+                "seoDescription": "Kushal EF 630 electro fusion welding machine for large-diameter HDPE fittings up to 630 mm. 4500 VA, 8–48 V / 8–80 V output, temperature compensation, ISO 13950-2 Class B. Get a quote.",
                 "faq": [
+                  {
+                    "q": "Which brand is the EF 630 electro fusion machine?",
+                    "a": "The EF 630 is a Kushal brand electro fusion machine, made in India. Anek Industrial Plastics supplies Kushal machines from Mumbai."
+                  },
                   {
                     "q": "What size of fittings can the EF 630 weld?",
                     "a": "Electrofusion fittings up to 630 mm diameter."
@@ -958,27 +978,29 @@
                     "q": "What output voltage does the EF 630 have?",
                     "a": "8–48 V / 8–80 V, with 4500 VA power and 100 A current."
                   }
-                ]
+                ],
+                "brand": "Kushal"
               }
             ],
-            "seoTitle": "Electrofusion Machine for Water Pipeline HDPE Fittings – ECO 315, EF 315, EF 630",
+            "seoTitle": "Kushal Electrofusion Machine for Water Pipeline HDPE Fittings – ECO 315, EF 315, EF 630",
             "seoDescription": "Electro fusion welding machines for HDPE pipe fittings in water pipelines: ECO 315 and EF 315 (up to 315 mm) and EF 630 (up to 630 mm). Mumbai supplier."
           },
           {
             "slug": "gas",
             "name": "Gas Pipeline Application (HDPE / MDPE Pipe Fittings)",
-            "short": "Electro fusion machines for HDPE / MDPE pipe fittings in gas pipelines.",
-            "description": "Electro fusion machines for HDPE / MDPE pipe fittings in gas pipelines. Choose a model below.",
+            "short": "Kushal electro fusion machines for HDPE / MDPE pipe fittings in gas pipelines.",
+            "description": "Kushal electro fusion machines for HDPE / MDPE pipe fittings in gas pipelines. Choose a model below.",
             "image": "/assets/img/p-ef-160.webp",
             "children": [
               {
                 "slug": "ef-160",
                 "name": "EF 160",
-                "short": "Portable electro fusion machine for HDPE / MDPE gas pipe fittings up to 160 mm.",
-                "description": "EF 160 is a compact single-phase electro fusion welding machine for HDPE / MDPE gas pipe fittings up to 160 mm. It has 8–48 V output, temperature compensation and automatic voltage control, comes in a carry case, and is classified to ISO 13950-2 Class B and ISO 12176-2.",
+                "short": "Kushal portable electro fusion machine for HDPE / MDPE gas pipe fittings up to 160 mm.",
+                "description": "Kushal EF 160 is a compact single-phase electro fusion welding machine for HDPE / MDPE gas pipe fittings up to 160 mm. It has 8–48 V output, temperature compensation and automatic voltage control, comes in a carry case, and is classified to ISO 13950-2 Class B and ISO 12176-2.",
                 "image": "/assets/img/p-ef-160.webp",
                 "children": [],
                 "features": [
+                  "Kushal make – Made in India",
                   "Fittings up to 160 mm diameter",
                   "8–48 V output for different fitting makes",
                   "Temperature compensation and automatic voltage control",
@@ -987,6 +1009,7 @@
                   "ISO 13950-2 Class B / ISO 12176-2"
                 ],
                 "specs": {
+                  "Brand / Make": "Kushal (Made in India)",
                   "Input voltage": "Single phase 230 V AC",
                   "Frequency": "50/60 Hz",
                   "Generator required": "5 kVA with AVR control",
@@ -1012,9 +1035,13 @@
                   "Gas distribution"
                 ],
                 "zoom": "/assets/img/p-ef-160-lg.webp",
-                "seoTitle": "EF 160 Electro Fusion Welding Machine for Gas Pipe Fittings – HDPE / MDPE up to 160 mm",
-                "seoDescription": "EF 160 electro fusion welding machine for HDPE / MDPE gas pipe fittings up to 160 mm. 8–48 V, 1600 VA, carry case, ISO 13950-2 Class B. Get a quote.",
+                "seoTitle": "Kushal EF 160 Electro Fusion Welding Machine for Gas Pipe Fittings – HDPE / MDPE up to 160 mm",
+                "seoDescription": "Kushal EF 160 electro fusion welding machine for HDPE / MDPE gas pipe fittings up to 160 mm. 8–48 V, 1600 VA, carry case, ISO 13950-2 Class B. Get a quote.",
                 "faq": [
+                  {
+                    "q": "Which brand is the EF 160 electro fusion machine?",
+                    "a": "The EF 160 is a Kushal brand electro fusion machine, made in India. Anek Industrial Plastics supplies Kushal machines from Mumbai."
+                  },
                   {
                     "q": "What is the EF 160 used for?",
                     "a": "Welding HDPE / MDPE electrofusion fittings up to 160 mm in gas distribution pipelines."
@@ -1023,16 +1050,18 @@
                     "q": "Does the EF 160 come with a carry case?",
                     "a": "Yes, it is supplied in a rugged carry case."
                   }
-                ]
+                ],
+                "brand": "Kushal"
               },
               {
                 "slug": "fustro-160",
                 "name": "FUSTRO 160",
-                "short": "Advanced electro fusion machine with data log and Android GPS app, for gas fittings up to 160 mm.",
-                "description": "FUSTRO 160 is an advanced single-phase electro fusion welding machine for HDPE / MDPE gas pipe fittings up to 160 mm. It adds resistance check, IP rating, data logging and an Android app with GPS and data log to the EF 160 feature set, and is classified to ISO 13950-2 Class B and ISO 12176-2.",
+                "short": "Kushal advanced electro fusion machine with data log and Android GPS app, for gas fittings up to 160 mm.",
+                "description": "Kushal FUSTRO 160 is an advanced single-phase electro fusion welding machine for HDPE / MDPE gas pipe fittings up to 160 mm. It adds resistance check, IP rating, data logging and an Android app with GPS and data log to the EF 160 feature set, and is classified to ISO 13950-2 Class B and ISO 12176-2.",
                 "image": "/assets/img/p-fustro-160.webp",
                 "children": [],
                 "features": [
+                  "Kushal make – Made in India",
                   "Fittings up to 160 mm diameter",
                   "Android app with GPS and data log",
                   "Built-in data logging",
@@ -1042,6 +1071,7 @@
                   "ISO 13950-2 Class B / ISO 12176-2"
                 ],
                 "specs": {
+                  "Brand / Make": "Kushal (Made in India)",
                   "Input voltage": "Single phase 230 V AC",
                   "Frequency": "50/60 Hz",
                   "Generator required": "5 kVA with AVR control",
@@ -1067,9 +1097,13 @@
                   "Gas distribution"
                 ],
                 "zoom": "/assets/img/p-fustro-160-lg.webp",
-                "seoTitle": "FUSTRO 160 Electrofusion Machine with Android App, GPS & Data Log – Gas Fittings up to 160 mm",
-                "seoDescription": "FUSTRO 160 electro fusion welding machine for HDPE / MDPE gas pipe fittings up to 160 mm, with data log, Android GPS app, resistance check and IP rating. Get a quote.",
+                "seoTitle": "Kushal FUSTRO 160 Electrofusion Machine with Android App, GPS & Data Log – Gas Fittings up to 160 mm",
+                "seoDescription": "Kushal FUSTRO 160 electro fusion welding machine for HDPE / MDPE gas pipe fittings up to 160 mm, with data log, Android GPS app, resistance check and IP rating. Get a quote.",
                 "faq": [
+                  {
+                    "q": "Which brand is the FUSTRO 160 electro fusion machine?",
+                    "a": "The FUSTRO 160 is a Kushal brand electro fusion machine, made in India. Anek Industrial Plastics supplies Kushal machines from Mumbai."
+                  },
                   {
                     "q": "What extra features does FUSTRO 160 have over EF 160?",
                     "a": "Built-in data log, Android app with GPS and data log, resistance check before fusion and an IP-rated body."
@@ -1078,26 +1112,28 @@
                     "q": "What size of fittings can it weld?",
                     "a": "HDPE / MDPE electrofusion fittings up to 160 mm diameter."
                   }
-                ]
+                ],
+                "brand": "Kushal"
               }
             ],
-            "seoTitle": "Electrofusion Machine for Gas Pipeline HDPE / MDPE Fittings – EF 160 & FUSTRO 160",
+            "seoTitle": "Kushal Electrofusion Machine for Gas Pipeline HDPE / MDPE Fittings – EF 160 & FUSTRO 160",
             "seoDescription": "Electro fusion welding machines for HDPE / MDPE gas pipe fittings up to 160 mm: EF 160 and FUSTRO 160 with data log and Android GPS app. ISO 13950-2 Class B. Mumbai supplier."
           },
           {
             "slug": "petrol",
             "name": "Petrol Pipeline Application",
-            "short": "Electro fusion machines for petrol and fuel station pipeline fittings – KPS, OPW, FITLYT, TASUNO, HAVLOCK.",
-            "description": "Electro fusion machines for petrol and fuel station pipelines. Our machines weld KPS, OPW, FITLYT, TASUNO and HAVLOCK electrofusion fittings. Choose a model below.",
+            "short": "Kushal electro fusion machines for petrol and fuel station pipeline fittings – KPS, OPW, FITLYT, TASUNO, HAVLOCK.",
+            "description": "Kushal electro fusion machines for petrol and fuel station pipelines. Our machines weld KPS, OPW, FITLYT, TASUNO and HAVLOCK electrofusion fittings. Choose a model below.",
             "image": "/assets/img/p-fustro-90.webp",
             "children": [
               {
                 "slug": "fustro-90",
                 "name": "FUSTRO 90",
-                "short": "Compact electro fusion machine for petrol pipeline fittings up to 90 mm.",
-                "description": "FUSTRO 90 is a compact single-phase electro fusion welding machine for petrol and fuel station pipeline fittings up to 90 mm. It has 8–48 V output, temperature compensation and automatic voltage control, comes in a carry case, and is classified to ISO 13950-2 Class B and ISO 12176-2. Welds KPS, OPW, FITLYT, TASUNO and HAVLOCK electrofusion fittings used in petrol station pipelines.",
+                "short": "Kushal compact electro fusion machine for petrol pipeline fittings up to 90 mm.",
+                "description": "Kushal FUSTRO 90 is a compact single-phase electro fusion welding machine for petrol and fuel station pipeline fittings up to 90 mm. It has 8–48 V output, temperature compensation and automatic voltage control, comes in a carry case, and is classified to ISO 13950-2 Class B and ISO 12176-2. Welds KPS, OPW, FITLYT, TASUNO and HAVLOCK electrofusion fittings used in petrol station pipelines.",
                 "image": "/assets/img/p-fustro-90.webp",
                 "features": [
+                  "Kushal make – Made in India",
                   "Fittings up to 90 mm diameter",
                   "8–48 V output for different fitting makes",
                   "Temperature compensation and automatic voltage control",
@@ -1106,6 +1142,7 @@
                   "ISO 13950-2 Class B / ISO 12176-2"
                 ],
                 "specs": {
+                  "Brand / Make": "Kushal (Made in India)",
                   "Input voltage": "Single phase 230 V AC",
                   "Frequency": "50/60 Hz",
                   "Generator required": "5 kVA with AVR control",
@@ -1141,9 +1178,13 @@
                     "HAVLOCK"
                   ]
                 },
-                "seoTitle": "FUSTRO 90 Electrofusion Machine for KPS, OPW, FITLYT, TASUNO & HAVLOCK Petrol Pipe Fittings",
-                "seoDescription": "FUSTRO 90 electro fusion welding machine for petrol and fuel station pipeline fittings up to 90 mm. Compatible with KPS, OPW, FITLYT, TASUNO and HAVLOCK electrofusion fittings. Anek Industrial Plastics, Mumbai.",
+                "seoTitle": "Kushal FUSTRO 90 Electrofusion Machine for KPS, OPW, FITLYT, TASUNO & HAVLOCK Petrol Pipe Fittings",
+                "seoDescription": "Kushal FUSTRO 90 electro fusion welding machine for petrol and fuel station pipeline fittings up to 90 mm. Compatible with KPS, OPW, FITLYT, TASUNO and HAVLOCK electrofusion fittings. Anek Industrial Plastics, Mumbai.",
                 "faq": [
+                  {
+                    "q": "Which brand is the FUSTRO 90 electro fusion machine?",
+                    "a": "The FUSTRO 90 is a Kushal brand electro fusion machine, made in India. Anek Industrial Plastics supplies Kushal machines from Mumbai."
+                  },
                   {
                     "q": "Which petrol pipe fitting brands can the FUSTRO 90 weld?",
                     "a": "KPS, OPW, FITLYT, TASUNO and HAVLOCK electrofusion fittings used in petrol station pipelines."
@@ -1152,10 +1193,11 @@
                     "q": "What size of fittings can the FUSTRO 90 weld?",
                     "a": "Electrofusion fittings up to 90 mm diameter. It weighs 10 kg and comes in a carry case."
                   }
-                ]
+                ],
+                "brand": "Kushal"
               }
             ],
-            "seoTitle": "Electrofusion Machines for Petrol Pipelines – KPS, OPW, FITLYT, TASUNO & HAVLOCK Fittings",
+            "seoTitle": "Kushal Electrofusion Machines for Petrol Pipelines – KPS, OPW, FITLYT, TASUNO & HAVLOCK Fittings",
             "seoDescription": "Electro fusion welding machines for petrol and fuel station pipelines, compatible with KPS, OPW, FITLYT, TASUNO and HAVLOCK electrofusion fittings. Anek Industrial Plastics, Mumbai.",
             "compatible": {
               "title": "Compatible to Weld Below Brand Fittings",
@@ -1169,12 +1211,16 @@
             }
           }
         ],
-        "seoTitle": "Electro Fusion Machine (Electrofusion Welding Machine) for HDPE & MDPE Pipe – 90 to 630 mm",
-        "seoDescription": "Electro fusion / electrofusion welding machines for HDPE & MDPE pipe fittings – ECO 315, EF 315, EF 630 (water), EF 160, FUSTRO 160 (gas), FUSTRO 90 (petrol). Compare models, data log, Android GPS app. Supplier in Mumbai.",
+        "seoTitle": "Kushal Electro Fusion Machine (Electrofusion Welding Machine) for HDPE & MDPE Pipe – 90 to 630 mm",
+        "seoDescription": "Kushal electro fusion / electrofusion welding machines for HDPE & MDPE pipe fittings – ECO 315, EF 315, EF 630 (water), EF 160, FUSTRO 160 (gas), FUSTRO 90 (petrol). Compare models. Kushal machine supplier in Mumbai.",
         "faq": [
           {
             "q": "What is an electro fusion machine?",
             "a": "An electro fusion (electrofusion or electric fusion) machine supplies controlled power to an electrofusion fitting, melting and fusing the fitting to HDPE or MDPE pipe to make a leak-free joint."
+          },
+          {
+            "q": "Which brand are your electro fusion machines?",
+            "a": "All our electro fusion machines – ECO 315, EF 315, EF 630, EF 160, FUSTRO 160 and FUSTRO 90 – are Kushal brand, made in India. Anek Industrial Plastics supplies Kushal machines from Mumbai."
           },
           {
             "q": "Which electro fusion machine is used for HDPE pipe?",
@@ -1198,7 +1244,7 @@
           }
         ],
         "sizeChart": {
-          "title": "Compare Our Electro Fusion Machines",
+          "title": "Compare Kushal Electro Fusion Machines",
           "columns": [
             "Model",
             "Application",
@@ -1282,7 +1328,7 @@
         },
         "body": [
           "An <strong>electro fusion machine</strong> (also called an electrofusion machine, electric fusion machine or EF machine) supplies controlled voltage and time to an electrofusion fitting – coupler, elbow, tee, reducer or tapping saddle – so the fitting fuses to the HDPE or MDPE pipe and forms a leak-free joint.",
-          "Anek Industrial Plastics, Mumbai supplies <strong>electrofusion welding machines</strong> for every application: <a href=\"/products/welding-machine/electro-fusion-machines/water/\">water pipelines</a> up to 630 mm, <a href=\"/products/welding-machine/electro-fusion-machines/gas/\">HDPE / MDPE gas pipelines</a> up to 160 mm, and <a href=\"/products/welding-machine/electro-fusion-machines/petrol/\">petrol station pipelines</a> up to 90 mm. Models offer auto and manual fusion with barcode scanner, automatic voltage control, temperature compensation, data logging and an Android app with GPS, classified to ISO 13950-2 Class B and ISO 12176-2."
+          "All our electro fusion machines are <strong>Kushal brand</strong>, made in India. Anek Industrial Plastics, Mumbai supplies <strong>Kushal electrofusion welding machines</strong> for every application: <a href=\"/products/welding-machine/electro-fusion-machines/water/\">water pipelines</a> up to 630 mm, <a href=\"/products/welding-machine/electro-fusion-machines/gas/\">HDPE / MDPE gas pipelines</a> up to 160 mm, and <a href=\"/products/welding-machine/electro-fusion-machines/petrol/\">petrol station pipelines</a> up to 90 mm. Models offer auto and manual fusion with barcode scanner, automatic voltage control, temperature compensation, data logging and an Android app with GPS, classified to ISO 13950-2 Class B and ISO 12176-2."
         ]
       },
       {
