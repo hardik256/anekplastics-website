@@ -207,3 +207,6 @@ body.no-scroll{overflow:hidden}
 .faq details[open] summary::after{content:"–"}
 .faq details p{margin:0 0 16px;color:#3D4C5C}
 .product-info p a,.product-info li a{color:var(--accent);font-weight:600}
+.size-chart{max-width:640px}
+.size-chart td{white-space:nowrap}
+.chart-note{margin-top:14px;color:#3D4C5C;max-width:760px}

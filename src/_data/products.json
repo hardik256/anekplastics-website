@@ -21,7 +21,8 @@
       "ISO 4427 : 1996": "HDPE pipes 32 mm to 1000 mm OD",
       "DIN 8074/75": "HDPE pipes 20 mm to 630 mm OD",
       "Raw material grades": "PE-63, PE-80 and PE-100",
-      "Approvals": "Maharashtra Jeevan Pradhikaran (MJP), CIDCO"
+      "Approvals": "Maharashtra Jeevan Pradhikaran (MJP), CIDCO",
+      "HSN code": "39172110"
     },
     "applications": [
       "Water supply",
@@ -54,6 +55,14 @@
       {
         "q": "Which standards and approvals do your HDPE pipes meet?",
         "a": "IS 4984, IS 14333, ISO 4427 and DIN 8074/75, in PE-63, PE-80 and PE-100 grades. Our HDPE pipes are MJP and CIDCO approved."
+      },
+      {
+        "q": "What is the HSN code for HDPE pipe?",
+        "a": "The HSN code for HDPE pipes is 39172110."
+      },
+      {
+        "q": "What is the difference between HDPE pipe and DWC pipe?",
+        "a": "DWC pipes have a corrugated outer wall that provides high structural strength while using less material, making them lighter and more cost-effective for gravity-flow applications. Solid HDPE pipes are used for pressure applications like water supply."
       }
     ]
   },
@@ -119,11 +128,14 @@
           "Regular and rodent repellent types"
         ],
         "specs": {
-          "Standard": "IS 16098-Part 2",
+          "Standard": "IS 16098-Part 2:2013",
           "Sizes": "75 mm ID to 800 mm ID",
           "Stiffness class": "SN 4 & SN 8",
           "Type": "Regular and Rodent Repellent",
-          "End connection": "Plain and Socketed End – Rubber Ring Joint"
+          "End connection": "Plain and Socketed End – Rubber Ring Joint",
+          "Standard length": "6 m",
+          "HSN code": "39172190",
+          "Fittings & accessories": "On request – coupler, bend, tee, end cap, sealing ring, reducers, jointing jack"
         },
         "applications": [
           "Drainage",
@@ -137,7 +149,7 @@
             "alt": "HDPE DWC drainage pipe with socketed end"
           }
         ],
-        "seoTitle": "HDPE DWC Drainage & Sewerage Pipe – IS 16098 Part 2, 75 mm to 800 mm ID, SN 4 & SN 8",
+        "seoTitle": "HDPE DWC Drainage & Sewerage Pipe – IS 16098 Part 2, Size Chart 75–600 mm ID, SN 4 & SN 8",
         "seoDescription": "HDPE DWC pipes for drainage and sewerage as per IS 16098 Part 2. 75 mm to 800 mm ID, SN 4 & SN 8, regular and rodent repellent, plain or socketed with rubber ring joint. Mumbai supplier.",
         "faq": [
           {
@@ -146,17 +158,91 @@
           },
           {
             "q": "What sizes of DWC drainage pipe are available?",
-            "a": "75 mm ID to 800 mm ID, in stiffness class SN 4 and SN 8."
+            "a": "75, 100, 135, 150, 170, 200, 250, 300, 400, 500 and 600 mm ID, in stiffness class SN 4 and SN 8, in 6 m lengths."
           },
           {
             "q": "Which standard do your DWC sewerage pipes follow?",
-            "a": "They are manufactured as per IS 16098 Part 2."
+            "a": "They comply with IS 16098 Part 2:2013 – structured wall plastic piping systems for non-pressure drainage and sewerage."
           },
           {
-            "q": "What end connections are available?",
-            "a": "Plain end and socketed end with rubber ring joint, in regular and rodent repellent types."
+            "q": "What is the difference between HDPE pipe and DWC pipe?",
+            "a": "DWC pipes have a corrugated outer wall that provides high structural strength while using less material, making them lighter and more cost-effective for gravity-flow applications. Solid HDPE pipes are used for pressure applications like water supply."
+          },
+          {
+            "q": "What is the HSN code for DWC pipe?",
+            "a": "39172190."
+          },
+          {
+            "q": "Which DWC fittings are available?",
+            "a": "Coupler, Bend, Tee, End Cap, Sealing Ring, Reducers and Jointing Jack – for all sizes, on request."
           }
-        ]
+        ],
+        "sizeChart": {
+          "title": "DWC Drainage & Sewerage Pipe Size Chart (IS 16098 Part 2)",
+          "columns": [
+            "ID (mm)",
+            "Class",
+            "Length"
+          ],
+          "rows": [
+            [
+              "75",
+              "SN 4 & SN 8",
+              "6 m"
+            ],
+            [
+              "100",
+              "SN 4 & SN 8",
+              "6 m"
+            ],
+            [
+              "135",
+              "SN 4 & SN 8",
+              "6 m"
+            ],
+            [
+              "150",
+              "SN 4 & SN 8",
+              "6 m"
+            ],
+            [
+              "170",
+              "SN 4 & SN 8",
+              "6 m"
+            ],
+            [
+              "200",
+              "SN 4 & SN 8",
+              "6 m"
+            ],
+            [
+              "250",
+              "SN 4 & SN 8",
+              "6 m"
+            ],
+            [
+              "300",
+              "SN 4 & SN 8",
+              "6 m"
+            ],
+            [
+              "400",
+              "SN 4 & SN 8",
+              "6 m"
+            ],
+            [
+              "500",
+              "SN 4 & SN 8",
+              "6 m"
+            ],
+            [
+              "600",
+              "SN 4 & SN 8",
+              "6 m"
+            ]
+          ],
+          "note": "Fittings and accessories for all sizes available on request: Coupler, Bend, Tee, End Cap, Sealing Ring, Reducers and Jointing Jack."
+        }
       },
       {
         "slug": "electrical-conduit-pipes",
@@ -178,12 +264,14 @@
           "Non-flame propagating"
         ],
         "specs": {
-          "Standard": "IS 16205: Part 24",
+          "Standard": "IS 16205: Part 24 (supersedes IS 14930 Part 2)",
           "Sizes": "40 mm OD to 315 mm OD",
           "Standard length": "Coils for 40, 50 and 63 mm | 6 m lengths from 75 mm OD",
           "Anti-rodent": "Yes",
           "UV protected": "Yes",
-          "Non-flame propagating": "Yes"
+          "Non-flame propagating": "Yes",
+          "HSN code": "39172190",
+          "Fittings & accessories": "On request – coupler, bend, tee, end cap, sealing ring, reducers, jointing jack"
         },
         "applications": [
           "Electrical cables",
@@ -191,7 +279,7 @@
           "Other cable protection"
         ],
         "seoTitle": "HDPE DWC Electrical Conduit Pipe – IS 16205 Part 24, 40 mm to 315 mm OD",
-        "seoDescription": "HDPE double wall corrugated conduit pipes for electric and telecom cable protection, IS 16205 Part 24. 40 mm to 315 mm OD, coils up to 63 mm, anti-rodent, UV protected. Mumbai supplier.",
+        "seoDescription": "HDPE DWC conduit pipes for electric, telecom and cable management, IS 16205 Part 24 (supersedes IS 14930 Part 2). Size chart 40 to 225 mm, 6 m lengths, anti-rodent, UV protected. Mumbai supplier.",
         "faq": [
           {
             "q": "What is a DWC conduit pipe for electrical cable?",
@@ -208,8 +296,70 @@
           {
             "q": "Is the conduit pipe anti-rodent and UV protected?",
             "a": "Yes – anti-rodent, UV protected and non-flame propagating, as per IS 16205 Part 24."
+          },
+          {
+            "q": "Is IS 14930 Part 2 still valid for DWC conduit pipe?",
+            "a": "IS 14930 Part 2 has been superseded by IS 16205: Part 24. Our DWC conduit pipes are manufactured as per IS 16205: Part 24."
+          },
+          {
+            "q": "What is the HSN code for DWC conduit pipe?",
+            "a": "39172190."
           }
-        ]
+        ],
+        "sizeChart": {
+          "title": "DWC Conduit Pipe Size Chart for Cable Management",
+          "columns": [
+            "Size (mm)",
+            "Length"
+          ],
+          "rows": [
+            [
+              "40",
+              "6 m"
+            ],
+            [
+              "50",
+              "6 m"
+            ],
+            [
+              "63",
+              "6 m"
+            ],
+            [
+              "75",
+              "6 m"
+            ],
+            [
+              "90",
+              "6 m"
+            ],
+            [
+              "110",
+              "6 m"
+            ],
+            [
+              "120",
+              "6 m"
+            ],
+            [
+              "160",
+              "6 m"
+            ],
+            [
+              "180",
+              "6 m"
+            ],
+            [
+              "200",
+              "6 m"
+            ],
+            [
+              "225",
+              "6 m"
+            ]
+          ],
+          "note": "40, 50 and 63 mm are also available in coils. Fittings and accessories for all sizes available on request: Coupler, Bend, Tee, End Cap, Sealing Ring, Reducers and Jointing Jack."
+        }
       }
     ],
     "seoTitle": "HDPE DWC Pipe (Double Wall Corrugated) Supplier in Mumbai – Drainage, Sewerage & Cable Conduit",
@@ -221,11 +371,19 @@
       },
       {
         "q": "What is the difference between HDPE pipe and DWC pipe?",
-        "a": "An HDPE pipe has a solid wall and is used for pressure applications such as water and gas, rated by pressure class (PN). A DWC pipe has a smooth inner and corrugated outer wall, is lighter, and is used for non-pressure drainage, sewerage and cable conduit, rated by ring stiffness (SN)."
+        "a": "DWC pipes have a corrugated outer wall that provides high structural strength while using less material, making them lighter and more cost-effective for gravity-flow applications. Solid HDPE pipes are used for pressure applications like water supply."
       },
       {
         "q": "Which DWC pipes do you supply?",
         "a": "Drainage & sewerage DWC pipes as per IS 16098 Part 2 (75 mm to 800 mm ID, SN 4 & SN 8) and electrical conduit DWC pipes as per IS 16205 Part 24 (40 mm to 315 mm OD)."
+      },
+      {
+        "q": "What is the HSN code for DWC pipe?",
+        "a": "The HSN code for DWC pipes is 39172190. (For solid HDPE pipes it is 39172110.)"
+      },
+      {
+        "q": "Are DWC pipe fittings available?",
+        "a": "Yes. Fittings and accessories for all sizes are available on request: Coupler, Bend, Tee, End Cap, Sealing Ring, Reducers and Jointing Jack."
       }
     ]
   },

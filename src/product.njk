@@ -146,6 +146,16 @@
 </section>
 {%- endif %}
 
+{%- if p.sizeChart %}
+<section class="wrap section">
+  <h2>{{ p.sizeChart.title }}</h2>
+  <div class="table-wrap size-chart"><table class="specs specs-multi">
+    <thead><tr>{% for h in p.sizeChart.columns %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead>
+    <tbody>{% for r in p.sizeChart.rows %}<tr>{% for v in r %}<td>{{ v }}</td>{% endfor %}</tr>{% endfor %}</tbody>
+  </table></div>
+  {%- if p.sizeChart.note %}<p class="chart-note">{{ p.sizeChart.note }}</p>{% endif %}
+</section>
+{%- endif %}
 {%- if p.parent and p.parent.children.length > 1 %}
 <section class="wrap section">
   <h2>Other {{ p.parent.name }} Products</h2>

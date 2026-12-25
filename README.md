@@ -44,6 +44,8 @@ Add an entry to `products.json` (top level = a menu category). To nest products 
 
 `faq` (optional) adds a Frequently Asked Questions section (and Google FAQ data): `"faq": [{"q": "Question?", "a": "Answer."}]`
 
+`sizeChart` (optional) adds a size table below the specs: `{"title": "…", "columns": ["ID (mm)", "Length"], "rows": [["75", "6 m"]], "note": "…"}`
+
 `zoom` (optional) is a larger photo shown when the product image is clicked; without it the normal image is enlarged.
 
 `slug` becomes the page address (`/products/hdpe-coils/`) – lowercase, hyphens, never change it once live.
