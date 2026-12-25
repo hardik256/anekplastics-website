@@ -32,3 +32,16 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+  indexnow:
+    # Tells Bing (and other IndexNow search engines) about every page after each deploy
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping IndexNow
+        run: |
+          sleep 30
+          URLS=$(curl -s https://anekplastics.com/sitemap.xml | grep -o '<loc>[^<]*' | sed 's/<loc>//' | jq -R . | jq -s .)
+          echo "$URLS" | jq length
+          curl -s -o /dev/null -w "IndexNow HTTP %{http_code}\n" -X POST https://api.indexnow.org/indexnow \
+            -H "Content-Type: application/json; charset=utf-8" \
+            -d "{\"host\":\"anekplastics.com\",\"key\":\"4303b68d420b4e9c964754ef718b01b6\",\"keyLocation\":\"https://anekplastics.com/4303b68d420b4e9c964754ef718b01b6.txt\",\"urlList\":$URLS}"
