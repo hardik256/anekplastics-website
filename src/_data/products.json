@@ -789,7 +789,7 @@
         "slug": "electro-fusion-machines",
         "name": "Electro Fusion Machines",
         "short": "For electrofusion couplers, tees, elbows and saddles.",
-        "description": "Electro fusion machines supply controlled power to electrofusion fittings, melting and fusing the fitting to the pipe. Ideal for repairs, tapping saddles and tight trench work.",
+        "description": "Electro fusion welding machines (electrofusion / electric fusion machines) for HDPE and MDPE pipe fittings in water, gas and petrol pipelines – from compact 90 mm units to 630 mm machines. Choose by application below.",
         "image": "/assets/img/p-eco-315.webp",
         "children": [
           {
@@ -1169,25 +1169,120 @@
             }
           }
         ],
-        "seoTitle": "Electro Fusion (Electric Fusion) Machine for HDPE & MDPE Pipe Fittings – Water, Gas & Petrol",
-        "seoDescription": "Electro fusion welding machines (electrofusion / electric fusion machines) for HDPE and MDPE pipe fittings – ECO 315, EF 315, EF 630 for water; EF 160 and FUSTRO 160 for gas; FUSTRO 90 for petrol. Mumbai supplier.",
+        "seoTitle": "Electro Fusion Machine (Electrofusion Welding Machine) for HDPE & MDPE Pipe – 90 to 630 mm",
+        "seoDescription": "Electro fusion / electrofusion welding machines for HDPE & MDPE pipe fittings – ECO 315, EF 315, EF 630 (water), EF 160, FUSTRO 160 (gas), FUSTRO 90 (petrol). Compare models, data log, Android GPS app. Supplier in Mumbai.",
         "faq": [
           {
             "q": "What is an electro fusion machine?",
             "a": "An electro fusion (electrofusion or electric fusion) machine supplies controlled power to an electrofusion fitting, melting and fusing the fitting to HDPE or MDPE pipe to make a leak-free joint."
           },
           {
+            "q": "Which electro fusion machine is used for HDPE pipe?",
+            "a": "For HDPE water pipelines: ECO 315 or EF 315 for fittings up to 315 mm, and EF 630 for fittings up to 630 mm."
+          },
+          {
             "q": "Which electro fusion machine is used for MDPE gas pipe?",
-            "a": "For HDPE / MDPE gas pipe fittings up to 160 mm, use the EF 160 or the FUSTRO 160. FUSTRO 160 adds data logging and an Android app with GPS."
+            "a": "For HDPE / MDPE gas pipe fittings up to 160 mm, use the EF 160 or the FUSTRO 160. FUSTRO 160 adds data logging, resistance check and an Android app with GPS."
           },
           {
-            "q": "Which machine should I choose for water pipelines?",
-            "a": "ECO 315 or EF 315 for fittings up to 315 mm, and EF 630 for large fittings up to 630 mm."
+            "q": "Can your machines weld electrofusion couplers of any brand?",
+            "a": "EF 315, EF 630, EF 160, FUSTRO 160 and FUSTRO 90 have 8–48 V variable output with barcode scanner input, so they work with electrofusion fittings of different makes. FUSTRO 90 is compatible with KPS, OPW, FITLYT, TASUNO and HAVLOCK petrol fittings."
           },
           {
-            "q": "Do you have an electrofusion machine with an app?",
-            "a": "Yes. The FUSTRO 160 works with an Android app with GPS and data log."
+            "q": "Do you have an electrofusion machine with an app and data log?",
+            "a": "Yes. The FUSTRO 160 works with an Android app with GPS and data log. EF 315, EF 630, EF 160 and FUSTRO 90 offer data log as an option."
+          },
+          {
+            "q": "What is the price of an electro fusion machine?",
+            "a": "The price depends on the model and fitting size range. Send us your requirement through the enquiry form, call +91 98204 53549 or WhatsApp us for a quotation."
           }
+        ],
+        "sizeChart": {
+          "title": "Compare Our Electro Fusion Machines",
+          "columns": [
+            "Model",
+            "Application",
+            "Max. fitting size",
+            "Output voltage",
+            "Power",
+            "Weight",
+            "Temp. compensation",
+            "Data log",
+            "Android app (GPS)"
+          ],
+          "rows": [
+            [
+              "ECO 315",
+              "Water",
+              "315 mm",
+              "40 V fixed",
+              "2200 VA",
+              "14 kg",
+              "No",
+              "No",
+              "No"
+            ],
+            [
+              "EF 315",
+              "Water",
+              "315 mm",
+              "8–48 V",
+              "2200 VA",
+              "14 kg",
+              "Yes",
+              "Optional",
+              "No"
+            ],
+            [
+              "EF 630",
+              "Water",
+              "630 mm",
+              "8–48 V / 8–80 V",
+              "4500 VA",
+              "18 kg",
+              "Yes",
+              "Optional",
+              "No"
+            ],
+            [
+              "EF 160",
+              "Gas (HDPE / MDPE)",
+              "160 mm",
+              "8–48 V",
+              "1600 VA",
+              "14 kg",
+              "Yes",
+              "Optional",
+              "No"
+            ],
+            [
+              "FUSTRO 160",
+              "Gas (HDPE / MDPE)",
+              "160 mm",
+              "8–48 V",
+              "1600 VA",
+              "14 kg",
+              "Yes",
+              "Yes",
+              "Yes"
+            ],
+            [
+              "FUSTRO 90",
+              "Petrol",
+              "90 mm",
+              "8–48 V",
+              "800 VA",
+              "10 kg",
+              "Yes",
+              "Optional",
+              "No"
+            ]
+          ],
+          "note": "Not sure which electrofusion machine fits your project? Send us the pipe size, material (HDPE / MDPE) and application, and we will recommend the right model."
+        },
+        "body": [
+          "An <strong>electro fusion machine</strong> (also called an electrofusion machine, electric fusion machine or EF machine) supplies controlled voltage and time to an electrofusion fitting – coupler, elbow, tee, reducer or tapping saddle – so the fitting fuses to the HDPE or MDPE pipe and forms a leak-free joint.",
+          "Anek Industrial Plastics, Mumbai supplies <strong>electrofusion welding machines</strong> for every application: <a href=\"/products/welding-machine/electro-fusion-machines/water/\">water pipelines</a> up to 630 mm, <a href=\"/products/welding-machine/electro-fusion-machines/gas/\">HDPE / MDPE gas pipelines</a> up to 160 mm, and <a href=\"/products/welding-machine/electro-fusion-machines/petrol/\">petrol station pipelines</a> up to 90 mm. Models offer auto and manual fusion with barcode scanner, automatic voltage control, temperature compensation, data logging and an Android app with GPS, classified to ISO 13950-2 Class B and ISO 12176-2."
         ]
       },
       {

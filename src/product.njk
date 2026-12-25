@@ -41,7 +41,11 @@
 {%- if p.children.length %}
 <section class="wrap section">
   <h1>{{ p.name }}</h1>
+  {%- if p.body %}
+  <div class="narrow cat-body">{% for para in p.body %}<p class="{{ 'lead' if loop.first }}">{{ para | safe }}</p>{% endfor %}</div>
+  {%- else %}
   <p class="lead narrow">{{ p.description }}</p>
+  {%- endif %}
   {%- if p.compatible %}
   <div class="compat-box">
     <h2>{{ p.compatible.title }}</h2>
@@ -146,16 +150,6 @@
 </section>
 {%- endif %}
 
-{%- if p.sizeChart %}
-<section class="wrap section">
-  <h2>{{ p.sizeChart.title }}</h2>
-  <div class="table-wrap size-chart"><table class="specs specs-multi">
-    <thead><tr>{% for h in p.sizeChart.columns %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead>
-    <tbody>{% for r in p.sizeChart.rows %}<tr>{% for v in r %}<td>{{ v }}</td>{% endfor %}</tr>{% endfor %}</tbody>
-  </table></div>
-  {%- if p.sizeChart.note %}<p class="chart-note">{{ p.sizeChart.note }}</p>{% endif %}
-</section>
-{%- endif %}
 {%- if p.parent and p.parent.children.length > 1 %}
 <section class="wrap section">
   <h2>Other {{ p.parent.name }} Products</h2>
@@ -166,6 +160,16 @@
   </div>
 </section>
 {%- endif %}
+{%- endif %}
+{%- if p.sizeChart %}
+<section class="wrap section">
+  <h2>{{ p.sizeChart.title }}</h2>
+  <div class="table-wrap size-chart"><table class="specs specs-multi">
+    <thead><tr>{% for h in p.sizeChart.columns %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead>
+    <tbody>{% for r in p.sizeChart.rows %}<tr>{% for v in r %}<td>{{ v }}</td>{% endfor %}</tr>{% endfor %}</tbody>
+  </table></div>
+  {%- if p.sizeChart.note %}<p class="chart-note">{{ p.sizeChart.note }}</p>{% endif %}
+</section>
 {%- endif %}
 {%- if p.faq %}
 <section class="wrap section faq">
