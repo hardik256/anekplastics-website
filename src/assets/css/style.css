@@ -222,3 +222,10 @@ body.no-scroll{overflow:hidden}
 .video iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:14px;display:block}
 .video-title{margin:10px 0 0;font-weight:600}
 .video-title a{color:var(--navy)}
+.guide{max-width:960px}
+.guide h2{margin-top:48px}
+.guide a:not(.btn){color:var(--accent);font-weight:600}
+.guide-table td{white-space:normal}
+.guide-table tbody th{white-space:normal;min-width:160px}
+.guide-cta{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;margin-top:48px;padding:28px;border-radius:16px;background:var(--soft);border:1px solid var(--line)}
+.guide-cta h2{margin:0 0 6px;font-size:24px}.guide-cta p{margin:0}
