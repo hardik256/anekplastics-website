@@ -146,17 +146,6 @@
 </section>
 {%- endif %}
 
-{%- if p.faq %}
-<section class="wrap section faq">
-  <h2>Frequently Asked Questions</h2>
-  {%- for f in p.faq %}
-  <details{% if loop.first %} open{% endif %}>
-    <summary>{{ f.q }}</summary>
-    <p>{{ f.a }}</p>
-  </details>
-  {%- endfor %}
-</section>
-{%- endif %}
 {%- if p.parent and p.parent.children.length > 1 %}
 <section class="wrap section">
   <h2>Other {{ p.parent.name }} Products</h2>
@@ -167,4 +156,15 @@
   </div>
 </section>
 {%- endif %}
+{%- endif %}
+{%- if p.faq %}
+<section class="wrap section faq">
+  <h2>Frequently Asked Questions</h2>
+  {%- for f in p.faq %}
+  <details{% if loop.first %} open{% endif %}>
+    <summary>{{ f.q }}</summary>
+    <p>{{ f.a }}</p>
+  </details>
+  {%- endfor %}
+</section>
 {%- endif %}
