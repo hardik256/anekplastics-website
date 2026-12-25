@@ -20,7 +20,9 @@
 <meta property="og:image" content="{{ ogImage or (site.url + '/assets/img/og.png') }}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0F2A44">
-<link rel="icon" href="/assets/img/favicon.png" type="image/png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/assets/img/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
@@ -38,7 +40,7 @@
 <header class="header">
   <nav class="wrap nav" aria-label="Main">
     <a class="logo" href="/" aria-label="{{ site.name }} home">
-      <img src="/assets/img/logo.png" alt="{{ site.name }}" width="225" height="44">
+      <img src="/assets/img/logo.png?v={{ build.v }}" alt="{{ site.name }}" width="216" height="44">
     </a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
