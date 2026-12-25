@@ -1,0 +1,14 @@
+name: Check HTTPS
+on: workflow_dispatch
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for h in anekplastics.com www.anekplastics.com; do
+            echo "== cert $h"; echo | openssl s_client -connect $h:443 -servername $h 2>/dev/null | openssl x509 -noout -subject -ext subjectAltName -enddate || echo "NO CERT"
+          done
+          for u in http://anekplastics.com/ https://anekplastics.com/ http://www.anekplastics.com/ https://www.anekplastics.com/ https://www.anekplastics.com/electro-fusion-machine.php https://anekplastics.com/electro-fusion-machine.php http://www.anekplastics.com/hdpe-pipes.php; do
+            printf "%-60s " "$u"; curl -s -o /dev/null -w "%{http_code} -> %{redirect_url} ssl=%{ssl_verify_result}\n" -m 20 "$u" || echo "FAILED (curl exit $?)"
+          done
+          dig +short www.anekplastics.com CNAME; dig +short anekplastics.com A
